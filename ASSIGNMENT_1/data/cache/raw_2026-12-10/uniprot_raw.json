@@ -1,0 +1,4384 @@
+{
+  "RAC1": {
+    "human": [
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "P63000",
+        "organism": {
+          "scientificName": "Homo sapiens",
+          "commonName": "Human",
+          "taxonId": 9606,
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Chordata",
+            "Craniata",
+            "Vertebrata",
+            "Euteleostomi",
+            "Mammalia",
+            "Eutheria",
+            "Euarchontoglires",
+            "Primates",
+            "Haplorrhini",
+            "Catarrhini",
+            "Hominidae",
+            "Homo"
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "evidences": [
+                {
+                  "evidenceCode": "ECO:0000312",
+                  "source": "HGNC",
+                  "id": "HGNC:9801"
+                }
+              ],
+              "value": "RAC1"
+            }
+          }
+        ],
+        "sequence": {
+          "value": "MQAIKCVVVGDGAVGKTCLLISYTTNAFPGEYIPTVFDNYSANVMVDGKPVNLGLWDTAGQEDYDRLRPLSYPQTDVFLICFSLVSPASFENVRAKWYPEVRHHCPNTPIILVGTKLDLRDDKDTIEKLKEKKLTPITYPQGLAMAKEIGAVKYLECSALTQRGLKTVFDEAIRAVLCPPPVKKRKRKCLLL",
+          "length": 192,
+          "molWeight": 21450,
+          "crc64": "ACEDF83A45E5EA67",
+          "md5": "77D01C8ED1DBA53DE467E8343EFD019F"
+        },
+        "extraAttributes": {
+          "uniParcId": "UPI000000060F"
+        }
+      }
+    ],
+    "mouse": [
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "P63001",
+        "organism": {
+          "scientificName": "Mus musculus",
+          "commonName": "Mouse",
+          "taxonId": 10090,
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Chordata",
+            "Craniata",
+            "Vertebrata",
+            "Euteleostomi",
+            "Mammalia",
+            "Eutheria",
+            "Euarchontoglires",
+            "Glires",
+            "Rodentia",
+            "Myomorpha",
+            "Muroidea",
+            "Muridae",
+            "Murinae",
+            "Mus",
+            "Mus"
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "evidences": [
+                {
+                  "evidenceCode": "ECO:0000312",
+                  "source": "MGI",
+                  "id": "MGI:97845"
+                }
+              ],
+              "value": "Rac1"
+            }
+          }
+        ],
+        "sequence": {
+          "value": "MQAIKCVVVGDGAVGKTCLLISYTTNAFPGEYIPTVFDNYSANVMVDGKPVNLGLWDTAGQEDYDRLRPLSYPQTDVFLICFSLVSPASFENVRAKWYPEVRHHCPNTPIILVGTKLDLRDDKDTIEKLKEKKLTPITYPQGLAMAKEIGAVKYLECSALTQRGLKTVFDEAIRAVLCPPPVKKRKRKCLLL",
+          "length": 192,
+          "molWeight": 21450,
+          "crc64": "ACEDF83A45E5EA67",
+          "md5": "77D01C8ED1DBA53DE467E8343EFD019F"
+        },
+        "extraAttributes": {
+          "uniParcId": "UPI000000060F"
+        }
+      }
+    ],
+    "rat": [
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "Q6RUV5",
+        "organism": {
+          "scientificName": "Rattus norvegicus",
+          "commonName": "Rat",
+          "taxonId": 10116,
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Chordata",
+            "Craniata",
+            "Vertebrata",
+            "Euteleostomi",
+            "Mammalia",
+            "Eutheria",
+            "Euarchontoglires",
+            "Glires",
+            "Rodentia",
+            "Myomorpha",
+            "Muroidea",
+            "Muridae",
+            "Murinae",
+            "Rattus"
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "evidences": [
+                {
+                  "evidenceCode": "ECO:0000312",
+                  "source": "RGD",
+                  "id": "619755"
+                }
+              ],
+              "value": "Rac1"
+            }
+          }
+        ],
+        "sequence": {
+          "value": "MQAIKCVVVGDGAVGKTCLLISYTTNAFPGEYIPTVFDNYSANVMVDGKPVNLGLWDTAGQEDYDRLRPLSYPQTDVFLICFSLVSPASFENVRAKWYPEVRHHCPNTPIILVGTKLDLRDDKDTIEKLKEKKLTPITYPQGLAMAKEIGAVKYLECSALTQRGLKTVFDEAIRAVLCPPPVKKRKRKCLLL",
+          "length": 192,
+          "molWeight": 21450,
+          "crc64": "ACEDF83A45E5EA67",
+          "md5": "77D01C8ED1DBA53DE467E8343EFD019F"
+        },
+        "extraAttributes": {
+          "uniParcId": "UPI000000060F"
+        }
+      }
+    ],
+    "bovine": [
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "P62998",
+        "organism": {
+          "scientificName": "Bos taurus",
+          "commonName": "Bovine",
+          "taxonId": 9913,
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Chordata",
+            "Craniata",
+            "Vertebrata",
+            "Euteleostomi",
+            "Mammalia",
+            "Eutheria",
+            "Laurasiatheria",
+            "Artiodactyla",
+            "Ruminantia",
+            "Pecora",
+            "Bovidae",
+            "Bovinae",
+            "Bos"
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "evidences": [
+                {
+                  "evidenceCode": "ECO:0000250",
+                  "source": "UniProtKB",
+                  "id": "P63000"
+                }
+              ],
+              "value": "RAC1"
+            }
+          }
+        ],
+        "sequence": {
+          "value": "MQAIKCVVVGDGAVGKTCLLISYTTNAFPGEYIPTVFDNYSANVMVDGKPVNLGLWDTAGQEDYDRLRPLSYPQTDVFLICFSLVSPASFENVRAKWYPEVRHHCPNTPIILVGTKLDLRDDKDTIEKLKEKKLTPITYPQGLAMAKEIGAVKYLECSALTQRGLKTVFDEAIRAVLCPPPVKKRKRKCLLL",
+          "length": 192,
+          "molWeight": 21450,
+          "crc64": "ACEDF83A45E5EA67",
+          "md5": "77D01C8ED1DBA53DE467E8343EFD019F"
+        },
+        "extraAttributes": {
+          "uniParcId": "UPI000000060F"
+        }
+      }
+    ],
+    "fruit_fly": [
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "P40792",
+        "organism": {
+          "scientificName": "Drosophila melanogaster",
+          "commonName": "Fruit fly",
+          "taxonId": 7227,
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Ecdysozoa",
+            "Arthropoda",
+            "Altocrustacea",
+            "Allotriocarida",
+            "Hexapoda",
+            "Insecta",
+            "Pterygota",
+            "Neoptera",
+            "Eumetabola",
+            "Endopterygota",
+            "Aparaglossata",
+            "Panorpida",
+            "Diptera",
+            "Brachycera",
+            "Muscomorpha",
+            "Ephydroidea",
+            "Drosophilidae",
+            "Drosophila",
+            "Sophophora"
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "value": "Rac1"
+            }
+          }
+        ],
+        "sequence": {
+          "value": "MQAIKCVVVGDGAVGKTCLLISYTTNAFPGEYIPTVFDNYSANVMVDAKPINLGLWDTAGQEDYDRLRPLSYPQTDVFLICFSLVNPASFENVRAKWYPEVRHHCPSTPIILVGTKLDLRDDKNTIEKLRDKKLAPITYPQGLAMAKEIGAVKYLECSALTQKGLKTVFDEAIRSVLCPVLQPKSKRKCALL",
+          "length": 192,
+          "molWeight": 21354,
+          "crc64": "F910B54BDBD8AFA3",
+          "md5": "9D7E6928EBD6ABE5E863A648FF8A38F1"
+        },
+        "extraAttributes": {
+          "uniParcId": "UPI0000124744"
+        }
+      }
+    ]
+  },
+  "RAC2": {
+    "human": [
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "P15153",
+        "organism": {
+          "scientificName": "Homo sapiens",
+          "commonName": "Human",
+          "taxonId": 9606,
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Chordata",
+            "Craniata",
+            "Vertebrata",
+            "Euteleostomi",
+            "Mammalia",
+            "Eutheria",
+            "Euarchontoglires",
+            "Primates",
+            "Haplorrhini",
+            "Catarrhini",
+            "Hominidae",
+            "Homo"
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "evidences": [
+                {
+                  "evidenceCode": "ECO:0000312",
+                  "source": "HGNC",
+                  "id": "HGNC:9802"
+                }
+              ],
+              "value": "RAC2"
+            }
+          }
+        ],
+        "sequence": {
+          "value": "MQAIKCVVVGDGAVGKTCLLISYTTNAFPGEYIPTVFDNYSANVMVDSKPVNLGLWDTAGQEDYDRLRPLSYPQTDVFLICFSLVSPASYENVRAKWFPEVRHHCPSTPIILVGTKLDLRDDKDTIEKLKEKKLAPITYPQGLALAKEIDSVKYLECSALTQRGLKTVFDEAIRAVLCPQPTRQQKRACSLL",
+          "length": 192,
+          "molWeight": 21429,
+          "crc64": "2A1F1266B07C3210",
+          "md5": "5F081DFE8DEA7EC44E30F961966E834D"
+        },
+        "extraAttributes": {
+          "uniParcId": "UPI00001110AB"
+        }
+      }
+    ],
+    "mouse": [
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "Q05144",
+        "organism": {
+          "scientificName": "Mus musculus",
+          "commonName": "Mouse",
+          "taxonId": 10090,
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Chordata",
+            "Craniata",
+            "Vertebrata",
+            "Euteleostomi",
+            "Mammalia",
+            "Eutheria",
+            "Euarchontoglires",
+            "Glires",
+            "Rodentia",
+            "Myomorpha",
+            "Muroidea",
+            "Muridae",
+            "Murinae",
+            "Mus",
+            "Mus"
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "evidences": [
+                {
+                  "evidenceCode": "ECO:0000312",
+                  "source": "MGI",
+                  "id": "MGI:97846"
+                }
+              ],
+              "value": "Rac2"
+            }
+          }
+        ],
+        "sequence": {
+          "value": "MQAIKCVVVGDGAVGKTCLLISYTTNAFPGEYIPTVFDNYSANVMVDSKPVNLGLWDTAGQEDYDRLRPLSYPQTDVFLICFSLVSPASYENVRAKWFPEVRHHCPSTPIILVGTKLDLRDDKDTIEKLKEKKLAPITYPQGLALAKDIDSVKYLECSALTQRGLKTVFDEAIRAVLCPQPTRQQKRPCSLL",
+          "length": 192,
+          "molWeight": 21441,
+          "crc64": "2A1F1266AB9D7705",
+          "md5": "9F76A39EC4F4A043A1EE5A242B09B13D"
+        },
+        "extraAttributes": {
+          "uniParcId": "UPI0000001881"
+        }
+      }
+    ],
+    "bovine": [
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "Q9TU25",
+        "organism": {
+          "scientificName": "Bos taurus",
+          "commonName": "Bovine",
+          "taxonId": 9913,
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Chordata",
+            "Craniata",
+            "Vertebrata",
+            "Euteleostomi",
+            "Mammalia",
+            "Eutheria",
+            "Laurasiatheria",
+            "Artiodactyla",
+            "Ruminantia",
+            "Pecora",
+            "Bovidae",
+            "Bovinae",
+            "Bos"
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "evidences": [
+                {
+                  "evidenceCode": "ECO:0000250",
+                  "source": "UniProtKB",
+                  "id": "P15153"
+                }
+              ],
+              "value": "RAC2"
+            }
+          }
+        ],
+        "sequence": {
+          "value": "MQAIKCVVVGDGAVGKTCLLISYTTNAFPGEYIPTVFDNYSANVMVDSKPVNLGLWDTAGQEDYDRLRPLSYPQTDVFLICFSLVSPASYENVRAKWFPEVRHHCPSTPIILVGTKLDLRDDKDTIEKLKEKKLAPITYPQGLALAKEIDSVKYLECSALTQRGLKTVFDEAIRAVLCPQPTRPQKRPCSIL",
+          "length": 192,
+          "molWeight": 21424,
+          "crc64": "2B5D6266AACC3210",
+          "md5": "08A1264E2BD84F633C860CD62A762951"
+        },
+        "extraAttributes": {
+          "uniParcId": "UPI000013305E"
+        }
+      }
+    ],
+    "fruit_fly": [
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "P48554",
+        "organism": {
+          "scientificName": "Drosophila melanogaster",
+          "commonName": "Fruit fly",
+          "taxonId": 7227,
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Ecdysozoa",
+            "Arthropoda",
+            "Altocrustacea",
+            "Allotriocarida",
+            "Hexapoda",
+            "Insecta",
+            "Pterygota",
+            "Neoptera",
+            "Eumetabola",
+            "Endopterygota",
+            "Aparaglossata",
+            "Panorpida",
+            "Diptera",
+            "Brachycera",
+            "Muscomorpha",
+            "Ephydroidea",
+            "Drosophilidae",
+            "Drosophila",
+            "Sophophora"
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "value": "Rac2"
+            }
+          }
+        ],
+        "sequence": {
+          "value": "MQAIKCVVVGDGAVGKTCLLISYTTNAFPGEYIPTVFDNYSANVMVDAKPINLGLWDTAGQEDYDRLRPLSYPQTDVFLICFSLVNPASFENVRAKWFPEVRHHCPSVPIILVGTKLDLRDDKQTIEKLKDKKLTPITYPQGLAMAKEIAAVKYLECSALTQKGLKTVFDEAIRSVLCPVVRGPKRHKCALL",
+          "length": 192,
+          "molWeight": 21359,
+          "crc64": "06AE11CC18019982",
+          "md5": "6F80B407CB49DF5D9512980DEAC1788F"
+        },
+        "extraAttributes": {
+          "uniParcId": "UPI0000001497"
+        }
+      }
+    ]
+  },
+  "HACE1": {
+    "human": [
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "Q8IYU2",
+        "organism": {
+          "scientificName": "Homo sapiens",
+          "commonName": "Human",
+          "taxonId": 9606,
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Chordata",
+            "Craniata",
+            "Vertebrata",
+            "Euteleostomi",
+            "Mammalia",
+            "Eutheria",
+            "Euarchontoglires",
+            "Primates",
+            "Haplorrhini",
+            "Catarrhini",
+            "Hominidae",
+            "Homo"
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "value": "HACE1"
+            }
+          }
+        ],
+        "sequence": {
+          "value": "MERAMEQLNRLTRSLRRARTVELPEDNETAVYTLMPMVMADQHRSVSELLSNSKFDVNYAFGRVKRSLLHIAANCGSVECLVLLLKKGANPNYQDISGCTPLHLAARNGQKKCMSKLLEYSADVNICNNEGLTAIHWLAVNGRTELLHDLVQHVSDVDVEDAMGQTALHVACQNGHKTTVQCLLDSGADINRPNVSGATPLYFACSHGQRDTAQILLLRGAKYLPDKNGVTPLDLCVQGGYGETCEVLIQYHPRLFQTIIQMTQNEDLRENMLRQVLEHLSQQSESQYLKILTSLAEVATTNGHKLLSLSSNYDAQMKSLLRIVRMFCHVFRIGPSSPSNGIDMGYNGNKTPRSQVFKPLELLWHSLDEWLVLIATELMKNKRDSTEITSILLKQKGQDQDAASIPPFEPPGPGSYENLSTGTRESKPDALAGRQEASADCQDVISMTANRLSAVIQAFYMCCSCQMPPGMTSPRFIEFVCKHDEVLKCFVNRNPKIIFDHFHFLLECPELMSRFMHIIKAQPFKDRCEWFYEHLHSGQPDSDMVHRPVNENDILLVHRDSIFRSSCEVVSKANCAKLKQGIAVRFHGEEGMGQGVVREWFDILSNEIVNPDYALFTQSADGTTFQPNSNSYVNPDHLNYFRFAGQILGLALNHRQLVNIYFTRSFYKHILGIPVNYQDVASIDPEYAKNLQWILDNDISDLGLELTFSVETDVFGAMEEVPLKPGGGSILVTQNNKAEYVQLVTELRMTRAIQPQINAFLQGFHMFIPPSLIQLFDEYELELLLSGMPEIDVSDWIKNTEYTSGYEREDPVIQWFWEVVEDITQEERVLLLQFVTGSSRVPHGGFANIMGGSGLQNFTIAAVPYTPNLLPTSSTCINMLKLPEYPSKEILKDRLLVALHCGSYGYTMA",
+          "length": 909,
+          "molWeight": 102342,
+          "crc64": "8AEC09D9D29DC1D8",
+          "md5": "F02D550E730A1896EECC7FFE31D93A6E"
+        },
+        "extraAttributes": {
+          "uniParcId": "UPI00001602DC"
+        }
+      }
+    ],
+    "mouse": [
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "Q3U0D9",
+        "organism": {
+          "scientificName": "Mus musculus",
+          "commonName": "Mouse",
+          "taxonId": 10090,
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Chordata",
+            "Craniata",
+            "Vertebrata",
+            "Euteleostomi",
+            "Mammalia",
+            "Eutheria",
+            "Euarchontoglires",
+            "Glires",
+            "Rodentia",
+            "Myomorpha",
+            "Muroidea",
+            "Muridae",
+            "Murinae",
+            "Mus",
+            "Mus"
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "value": "Hace1"
+            }
+          }
+        ],
+        "sequence": {
+          "value": "MERAMEQLNRLTRSLRRARTVELPEDNETAVYTLMPMVMADQHRSVSELLSNSKFDVNYAFGRVKRSLLHIAANCGSVECLVLLLKKGANPNYQDISGCTPLHLAARNGQKKCMSKLLEYSADVNICNNEGLTAIHWLAVNGRTELLHDLVQHVTDVDVEDAMGQTALHVACQNGHKTTVQCLLDSGADINRPNVSGATPLYFACSHGQRDTAQILLLRGAKYLPDKNGVTPLDLCVQGGYGQTCEVLIQYHPRLFQTIVQMTQNEDLRENMLRQVLQHLSQQSESQYLKILTGLAEVATTNGHKLLSLSSNYDAQMKSLLRIVRIFCHVFRIGPSSPSNGIDMGYNGNKTPRSQVFKPLELLWHSLDEWLVLIATELMKNKEDSTDITSILLKQKGQDQEAPSLSAFEPPGPGSYESLPPGPGDSKPEVLAGEQEASADCQDVISVTANRLSAVIQAFYMCCSCQMPPGMTSPRFIEFVCKHDEVLKCFVNRNPKIIFDHFHFLLECPELMSRFMHIIKAQPFKDRCEWFYEHLHSGQPDSDMVHRPVSENDILLVHRDSIFRSSCEIVSKANCAKLKQGIAVRFHGEEGMGQGVVREWFDILSNEIVNPDYALFTQSADGTTFQPNSNSYVNPDHLNYFRFAGQILGLALNHRQLVNIYFTRSFYKHILGIPVNYQDVASIDPEYAKNLQWILDNDISDLGLELTFSVETDVFGAMEEVPLKPGGGSILVTQNNKAEYVQLVTELRMTRAIQPQINAFLQGFHMFIPPSLIQLFDEYELELLLSGMPEIDVNDWIKNTEYTSGYEREDPVIQWFWEVVEDITQEERVLLLQFVTGSSRVPHGGFANIMGGSGLQNFTIAAVPYTPNLLPTSSTCINMLKLPEYPSKEILKDRLLVALHCGSYGYTMA",
+          "length": 909,
+          "molWeight": 102114,
+          "crc64": "804F62A06E9C78A0",
+          "md5": "7922D18A5A4AAF71203EA989158F72E9"
+        },
+        "extraAttributes": {
+          "uniParcId": "UPI00001934E8"
+        }
+      }
+    ],
+    "rat": [
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "D3ZBM7",
+        "organism": {
+          "scientificName": "Rattus norvegicus",
+          "commonName": "Rat",
+          "taxonId": 10116,
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Chordata",
+            "Craniata",
+            "Vertebrata",
+            "Euteleostomi",
+            "Mammalia",
+            "Eutheria",
+            "Euarchontoglires",
+            "Glires",
+            "Rodentia",
+            "Myomorpha",
+            "Muroidea",
+            "Muridae",
+            "Murinae",
+            "Rattus"
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "value": "Hace1"
+            }
+          }
+        ],
+        "sequence": {
+          "value": "MERAMEQLNRLTRSLRRARTVELPEDNETAVYTLMPMVMADQHRSVSELLSNSKFDVNYAFGRVKRSLLHIAANCGSVECLVLLLKKGANPNYQDISGCTPLHLAARNGQKKCMSKLLEYSADVNICNNEGLTAIHWLAVNGRTELLHDLVQHVTDVDVEDAMGQTALHVACQNGHKTTVQCLLDSGADINRPNVAGATPLYFACSHGQRDTAQILLLRGAKYLPDKNGVTPLDLCVQGGYGQTCEVLIQYHPRLFQTIVQMTQNEDLRENMLRQVLQHLSQQSESQYLKILTGLAEVATTNGHKLLSLSSSYEAQMKSLLRIVRIFCHVFRIGPSSPSNGMDMGYNGNKTPRSQVFKPLELLWHSLDEWLVLIATELMKNKEDSADITSILLKQKGQDQEASCISAFEPPGPGSYERLSTGPGESKPDVLAGKQEASADCQDVISVTANRLSAVIQAFYMCCSCQMPPGMTSPRFIEFVCKHDEVLKCFVNRNPKIIFDHFHFLLECPELMSRFMHIIKAQPFKDRCEWFYEHLHSGQPDSDMVHRPVSENDILLVHRDSIFRSSCEIVSKANCAKLKQGIAVRFHGEEGMGQGVVREWFDILSNEIVNPDYALFTQSADGTTFQPNSNSYVNPDHLNYFRFAGQILGLALNHRQLVNIYFTRSFYKHILGIPVNYQDVASIDPEYAKNLQWILDNDISDLGLELTFSVETDVFGAMEEVPLKPGGGSILVTQNNKAEYVQLVTELRMTRAIQPQINAFLQGFHMFIPPSLIQLFDEYELELLLSGMPEIDVNDWIKNTEYTSGYEREDPVIQWFWEVVEDMTQEERVLLLQFVTGSSRVPHGGFANIMGGSGLQNFTIAAVPYTPNLLPTSSTCINMLKLPEYPSKEILKDRLLVALHCGSYGYTMA",
+          "length": 909,
+          "molWeight": 102159,
+          "crc64": "60C1FC2E282C2F99",
+          "md5": "44BE28D6A9DF858AEC0F6E5A3D560397"
+        },
+        "extraAttributes": {
+          "uniParcId": "UPI000024FE39"
+        }
+      }
+    ],
+    "bovine": [
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "F1N6G5",
+        "organism": {
+          "scientificName": "Bos taurus",
+          "commonName": "Bovine",
+          "taxonId": 9913,
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Chordata",
+            "Craniata",
+            "Vertebrata",
+            "Euteleostomi",
+            "Mammalia",
+            "Eutheria",
+            "Laurasiatheria",
+            "Artiodactyla",
+            "Ruminantia",
+            "Pecora",
+            "Bovidae",
+            "Bovinae",
+            "Bos"
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "value": "HACE1"
+            }
+          }
+        ],
+        "sequence": {
+          "value": "MERAMEQLNRLTRSLRRARTVELPDDNETAVYTLMPMVMADQHRSVSELLSNSKFDVNYAFGRVKRSLLHIAANCGSVECLVLLLKKGANPNYQDISGCTPLHLAARNGQKKCMSKLLEYSADVNICNNEGLTAIHWLAVNGRTELLHDLVQHVSDVDVEDAMGQTALHVACQNGHKTTVQCLLDSGADINRPNVSGATPLYFACSHGQRDTAQILLLRGAKYLSDKNGVTPLDLCVQGGYGETCEVLIQYHPRLFQTIIQMTQNEDLRENMLRQVLEHLSQQSESQYLKILTSLAEVATTNGHKLLSISSNYDAQMKSLLRIVRIFCHVFRIGPSSPSNGIDMGYNGNKTPRSQVFKPLELLWHSLDEWLVLIATELMKNKKDSTDITSILLKQKGQDQDGTSIPPFEPPGPGSYENLSTGTGESKPDVLGGKQEASADCQDVISMTANRLSAVIQAFYMCCSCQMPPGMTSPRFIEFVCKHDEVLKCFVNRNPKIIFDHFHFLLECPELMSRFMHIIKAQPFKDRCEWFYEHLHSGQPDSDMVHRPVNENDILLVHRDSIFRSSCEVVSKANCAKLKQGIAVRFHGEEGMGQGVVREWFDILSNEIVNPDYALFTQSADGTTFQPNSNSSVNPDHLNYFRFAGQILGLALNHRQLVNIYFTRSFYKHILGIPVNYQDVASIDPEYAKNLQWILDNDISDLGLELTFSVETDVFGAMEEVPLKPGGGSILVTQNNKAEYVQLVTELRMTRAIQPQINAFLQGFHMFIPPSLIQLFDEYELELLLSGMPEIDVSDWIKNTEYTSGYEREDPVIQWFWEVVEDITPEERVLLLQFVTGSSRVPHGGFANIMGGSGLQNFTIAAVPYTPNLLPTSSTCINMLKLPEYPSKEILKDRLLVALHCGSYGYTMA",
+          "length": 909,
+          "molWeight": 102053,
+          "crc64": "534963EB37072451",
+          "md5": "CE46E458219B77B925CE0C6798325006"
+        },
+        "extraAttributes": {
+          "uniParcId": "UPI0001D5778C"
+        }
+      }
+    ],
+    "chicken": [
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "E1C656",
+        "organism": {
+          "scientificName": "Gallus gallus",
+          "commonName": "Chicken",
+          "taxonId": 9031,
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Chordata",
+            "Craniata",
+            "Vertebrata",
+            "Euteleostomi",
+            "Archelosauria",
+            "Archosauria",
+            "Dinosauria",
+            "Saurischia",
+            "Theropoda",
+            "Coelurosauria",
+            "Aves",
+            "Neognathae",
+            "Galloanserae",
+            "Galliformes",
+            "Phasianidae",
+            "Phasianinae",
+            "Gallus"
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "value": "HACE1"
+            }
+          }
+        ],
+        "sequence": {
+          "value": "MERAMEQLNRLTRSLRRARTVELPDDNETAVYTLMPMVMADQHRSVSELLSNSKFDVNYAFGRVKRSLLHIAANCGSVECLVLLLKKGANPNYQDISGCTPLHLAARNGQKKCMSKLLEYSADVNICNNEGLTAIHWLAVNGRTELLHDLVQHVSNVDVEDAMGQTALHVACQNGHKTTVQCLLDSGADINRPNVSGATPLYFACSHGQRDTAQILLMRGAKYLPDKNGITPLDLCVQGGYGETCEVLIQYHPRLFQTIIQMTQNEDLRENMLRQVLEHLSQQSESQYLKILTSLAEVATTNGHKLLSLSSNYEAQMKSLLRIVRIFCHVFRIGPSSPSNGNDMGYNGNKTPRSQVFKVRKVYDVVRKIDVKEMNFTKHAFINQTSHEQEPLELLWHSLDEWLVLIATELMKNKRDSANITSILLKQKGPDHQDATPTPSFAAAGTESRKELSTDTGDSKTYEVAGKQEAYADCQDVISMTANRLSAVIQAFYMCCSCQMPQGMTSPRFIEFVCKHDDVLKCFVNRNPKIIFDHFHFLLECPELMSRFMHIIKAQPFKDRCEWFYEHLHSGQPDSDMVHRPVNENDILLVHRDSIFRSSCEVVSKANCAKLKQGIAVRFHGEEGMGQGVVREWFDILSSEIVNPDYALFTQSADGTTFQPNSNSSVNPDHLNYFRFAGQILGLALNHRQLVNIYFTRSFYKHILGIPVNYQDVASIDPEYAKNLQWILDNDISDLGLELTFSVETDVFGAMEEVPLKPGGASILVTQENKAEYVQLVTELRMTRAIQPQINAFLQGFHMFIPPSLIQLFDEYELELLLSGMPEIDVNDWLKNTEYTSGYERGDQVIQWFWDVVEELTQEERVLLLQFVTGSSRVPHGGFAHIMGGSGLQNFTIAAVPYTANLLPTSSTCINMLKLPEYPSKEILKDRLLVALHCGSYGYTMA",
+          "length": 942,
+          "molWeight": 106295,
+          "crc64": "BF1BB453CAACD295",
+          "md5": "698B5C01DD98B4289BDD50932C5C3EFC"
+        },
+        "extraAttributes": {
+          "uniParcId": "UPI0000ECC9EB"
+        }
+      }
+    ],
+    "african_clawed_frog": [
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "Q6DCL5",
+        "organism": {
+          "scientificName": "Xenopus laevis",
+          "commonName": "African clawed frog",
+          "taxonId": 8355,
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Chordata",
+            "Craniata",
+            "Vertebrata",
+            "Euteleostomi",
+            "Amphibia",
+            "Batrachia",
+            "Anura",
+            "Pipoidea",
+            "Pipidae",
+            "Xenopodinae",
+            "Xenopus",
+            "Xenopus"
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "value": "hace1"
+            }
+          }
+        ],
+        "sequence": {
+          "value": "MERAMEQLNRLTRSLRRARTVELPEDNETAVYTLMPMVMADQHRSVLELLSNSKFDVNYAFGRVKRSLLHIAANCGSVECLVLLLKRGADPNYQDISGCTPLHLAARNGQKKCMSKLLEYNADVNICNNEGLTAIHWLAVNGRTELLHDLVQHVTNVDVEDAMGQTALHVACQNGHKTTVLCLLDSGADINRPNVSGATPLYFACSHGQRDTAQILLLRGAKYLPDKNGVTPLDLCVQGGYGETCDILIQHHPRLFQTLIQMTQNEELRENMLRQVLEHLSQQSEVQYLKILTGLAEVATTNGHKLLSISSSYEAQMKSLLRIVRIFCHVFRIGPSSPNNGNDMGYNGNKTPRNQVFKVRNVSDVFRKINIKEMNLPKHTLIYQATSEQDPLELLWHSLDEWLVLIATELTKNKRDSSNIACILLKQSPLDQQDISLAHQSAIGESGNHDHLLASTRAGDLESCSAIGIQEPVADGQDVISMTANRLSAVIQAFYMCCSCQMPQGMTSPRFIEFVCKHDEVLKCFVTRNPKIIFDHFHFLLECPELMSRFMHIIKAQPFKERCEWFYEHLLAGQPDTDMVHRPVNENDILLVHRDSIFRSSCEVVFKSNCEKLKQGIAVRFHGEEGMGQGVVREWFDILSSEMINPDYALFTQSADGTTFQPNSNSSVNPDHLNYFRFAGEILGLALYHRQLVNIYFTRSFYKHILGIPVNYQDVASIDPEYAKNLQWILDNDISDLGLELTFSVETDVFGAMEEVPLKPGGASILVTQENKAEYVQLVTELRMTRAIQPQINGFLQGFHMFIPPSLIQLFDEYELELLLSGMPEIDVNDWMKNTEYTSGYERDDQVIQWFWEVVQELTQEERVLLLQFVTGSSRVPHGGFAYIMGGSGLQNFTIAAVAYTANLLPTSSTCINMLKLPEYPSKEILKDRLLVALHCGSYGYTMA",
+          "length": 944,
+          "molWeight": 106585,
+          "crc64": "1E87E6F0E6C5E21F",
+          "md5": "B21BA3A271CB5B77333675203467B7FF"
+        },
+        "extraAttributes": {
+          "uniParcId": "UPI00003E2644"
+        }
+      }
+    ],
+    "zebrafish": [
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "F8W2M1",
+        "organism": {
+          "scientificName": "Danio rerio",
+          "commonName": "Zebrafish",
+          "synonyms": [
+            "Brachydanio rerio"
+          ],
+          "taxonId": 7955,
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Chordata",
+            "Craniata",
+            "Vertebrata",
+            "Euteleostomi",
+            "Actinopterygii",
+            "Neopterygii",
+            "Teleostei",
+            "Ostariophysi",
+            "Cypriniformes",
+            "Danionidae",
+            "Danioninae",
+            "Danio"
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "value": "hace1"
+            }
+          }
+        ],
+        "sequence": {
+          "value": "MERAMEHLNVQLNRLTRSLRRARTVELPEDSETAVYTLMPMVMADQHRSVSELLLNSKFDVNYAFGRVKRSLLHIAANCGSVECLVLLLKRGANPNYQDISGCTPLHLAARNGQKKCMGRLLEYNADVNICNNEGLTAIHWLAVNGRTELLHDLVQHVTNVDVEDAMGQTALHVACQNGHKTTVQCLLDSGADINRPNVSGATPLYFACSHGQRDTAQILLLRGAKYLPDRNGVTPLDLCVQGGYGETCEILIQHHGRLFQTLIQMTQNDDIKENMLRQVLEHVSQQNDSNYQRILTSLAEVATTNGHKLLSLSSNFEVQTKSLLRIIRIFCHVFCLGPSSPNNGNDMGYNGNKTPRSQVFKPLELLWHSLDEWLVLISTELEKEITDTTRSSSGNDIASLFLKKQEVDHSVSSENPQLLLDASSVMKTPEVYADGQDVISMIANRLSAVIQAFYMCCSCQMPHGMTSPRFIEFVCKHDEVLKCFVTRNPKIIFNHFHFLLECPELMSRFMHIIKGQPFKDRCEWFYEHLLAGQPDSDMVHRPVNENDILLVHRDSLFRSSCEVVSKSSNEKLKQGIAVRFHGEEGMGQGVVREWFDILSNEIINPDYALFTQSADGTTFQPNSNSSVNPDHLNYFRFAGQILGLALYHRQLVNIYFTRSFYKHILGIPVSYQDVSSIDPEYAKNLQWILDNDISDLGLELTFSVETDVFGTMEEVPLKPGGTTIQVTQDNKEEYVQLVTELRMTRAIQPQINAFLQGFHTFIPPSLIQLFDEYELELLLSGMPEIDVMDWKRNTEYTSGYDLQEPVIQWFWEVVENLTQEERVLLLQFVTGSSRVPHGGFAFLMGGSGLQKFTVAAVPYTSNLLPTSSTCINMLKLPEYPSKDVLRDRLLVALHCGSYGYTMA",
+          "length": 904,
+          "molWeight": 102165,
+          "crc64": "EF05A362A6987FE0",
+          "md5": "FA8469EDB37C0B56C73B192198B0AC26"
+        },
+        "extraAttributes": {
+          "uniParcId": "UPI00024BB5CA"
+        }
+      }
+    ]
+  },
+  "PAK1": {
+    "human": [
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "Q13153",
+        "organism": {
+          "scientificName": "Homo sapiens",
+          "commonName": "Human",
+          "taxonId": 9606,
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Chordata",
+            "Craniata",
+            "Vertebrata",
+            "Euteleostomi",
+            "Mammalia",
+            "Eutheria",
+            "Euarchontoglires",
+            "Primates",
+            "Haplorrhini",
+            "Catarrhini",
+            "Hominidae",
+            "Homo"
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "evidences": [
+                {
+                  "evidenceCode": "ECO:0000303",
+                  "source": "PubMed",
+                  "id": "8805275"
+                },
+                {
+                  "evidenceCode": "ECO:0000312",
+                  "source": "HGNC",
+                  "id": "HGNC:8590"
+                }
+              ],
+              "value": "PAK1"
+            }
+          }
+        ],
+        "sequence": {
+          "value": "MSNNGLDIQDKPPAPPMRNTSTMIGAGSKDAGTLNHGSKPLPPNPEEKKKKDRFYRSILPGDKTNKKKEKERPEISLPSDFEHTIHVGFDAVTGEFTGMPEQWARLLQTSNITKSEQKKNPQAVLDVLEFYNSKKTSNSQKYMSFTDKSAEDYNSSNALNVKAVSETPAVPPVSEDEDDDDDDATPPPVIAPRPEHTKSVYTRSVIEPLPVTPTRDVATSPISPTENNTTPPDALTRNTEKQKKKPKMSDEEILEKLRSIVSVGDPKKKYTRFEKIGQGASGTVYTAMDVATGQEVAIKQMNLQQQPKKELIINEILVMRENKNPNIVNYLDSYLVGDELWVVMEYLAGGSLTDVVTETCMDEGQIAAVCRECLQALEFLHSNQVIHRDIKSDNILLGMDGSVKLTDFGFCAQITPEQSKRSTMVGTPYWMAPEVVTRKAYGPKVDIWSLGIMAIEMIEGEPPYLNENPLRALYLIATNGTPELQNPEKLSAIFRDFLNRCLEMDVEKRGSAKELLQHQFLKIAKPLSSLTPLIAAAKEATKNNH",
+          "length": 545,
+          "molWeight": 60647,
+          "crc64": "1A95CD5F2195CD7B",
+          "md5": "3E8D19052B87DE5BFC4954B226C2FF8F"
+        },
+        "extraAttributes": {
+          "uniParcId": "UPI000013ED74"
+        }
+      },
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "Q16512",
+        "organism": {
+          "scientificName": "Homo sapiens",
+          "commonName": "Human",
+          "taxonId": 9606,
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Chordata",
+            "Craniata",
+            "Vertebrata",
+            "Euteleostomi",
+            "Mammalia",
+            "Eutheria",
+            "Euarchontoglires",
+            "Primates",
+            "Haplorrhini",
+            "Catarrhini",
+            "Hominidae",
+            "Homo"
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "value": "PKN1"
+            }
+          }
+        ],
+        "sequence": {
+          "value": "MASDAVQSEPRSWSLLEQLGLAGADLAAPGVQQQLELERERLRREIRKELKLKEGAENLRRATTDLGRSLGPVELLLRGSSRRLDLLHQQLQELHAHVVLPDPAATHDGPQSPGAGGPTCSATNLSRVAGLEKQLAIELKVKQGAENMIQTYSNGSTKDRKLLLTAQQMLQDSKTKIDIIRMQLRRALQAGQLENQAAPDDTQGSPDLGAVELRIEELRHHFRVEHAVAEGAKNVLRLLSAAKAPDRKAVSEAQEKLTESNQKLGLLREALERRLGELPADHPKGRLLREELAAASSAAFSTRLAGPFPATHYSTLCKPAPLTGTLEVRVVGCRDLPETIPWNPTPSMGGPGTPDSRPPFLSRPARGLYSRSGSLSGRSSLKAEAENTSEVSTVLKLDNTVVGQTSWKPCGPNAWDQSFTLELERARELELAVFWRDQRGLCALKFLKLEDFLDNERHEVQLDMEPQGCLVAEVTFRNPVIERIPRLRRQKKIFSKQQGKAFQRARQMNIDVATWVRLLRRLIPNATGTGTFSPGASPGSEARTTGDISVEKLNLGTDSDSSPQKSSRDPPSSPSSLSSPIQESTAPELPSETQETPGPALCSPLRKSPLTLEDFKFLAVLGRGHFGKVLLSEFRPSGELFAIKALKKGDIVARDEVESLMCEKRILAAVTSAGHPFLVNLFGCFQTPEHVCFVMEYSAGGDLMLHIHSDVFSEPRAIFYSACVVLGLQFLHEHKIVYRDLKLDNLLLDTEGYVKIADFGLCKEGMGYGDRTSTFCGTPEFLAPEVLTDTSYTRAVDWWGLGVLLYEMLVGESPFPGDDEEEVFDSIVNDEVRYPRFLSAEAIGIMRRLLRRNPERRLGSSERDAEDVKKQPFFRTLGWEALLARRLPPPFVPTLSGRTDVSNFDEEFTGEAPTLSPPRDARPLTAAEQAAFLDFDFVAGGC",
+          "length": 942,
+          "molWeight": 103932,
+          "crc64": "61360295EC70BB8E",
+          "md5": "3493F966633C0810D7651F97B71543BF"
+        },
+        "extraAttributes": {
+          "uniParcId": "UPI000013CB15"
+        }
+      }
+    ],
+    "mouse": [
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "O88643",
+        "organism": {
+          "scientificName": "Mus musculus",
+          "commonName": "Mouse",
+          "taxonId": 10090,
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Chordata",
+            "Craniata",
+            "Vertebrata",
+            "Euteleostomi",
+            "Mammalia",
+            "Eutheria",
+            "Euarchontoglires",
+            "Glires",
+            "Rodentia",
+            "Myomorpha",
+            "Muroidea",
+            "Muridae",
+            "Murinae",
+            "Mus",
+            "Mus"
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "evidences": [
+                {
+                  "evidenceCode": "ECO:0000312",
+                  "source": "MGI",
+                  "id": "MGI:1339975"
+                }
+              ],
+              "value": "Pak1"
+            }
+          }
+        ],
+        "sequence": {
+          "value": "MSNNGVDIQDKPPAPPMRNTSTMIGAGSKDTGTLNHGSKPLPPNPEEKKKKDRFYRSILPGDKTNKKREKERPEISLPSDFEHTIHVGFDAVTGEFTGMPEQWARLLQTSNITKSEQKKNPQAVLDVLEFYNSKKTSNSKKYMSFTDKSAEDYNSSNTLNVKTVSETPAVPPVSEDDEDDDDDATPPPVIAPRPEHTKSVYTRSVIEPLPVTPTRDVATSPISPTENNTTPPDALTRNTEKQKKKPKMSDEEILEKLRSIVSVGDPKKKYTPFEKIGQGASGTVYTAMDVATGQEVAIKQMNLQQQPKKELIINEILVMRENKNPNIVNYLDSYLVGDELWVVMEYLAGGSLTDVVTETCMDEGQIAAVCRECLQALEFLHSNQVIHRDIKSDNILLGMDGSVKLTDFGFCAQITPEQSKRSTMVGTPYWMAPEVVTRKAYGPKVDIWSLGIMAIEMIEGEPPYLNENPLRALYLIATNGTPELQNPEKLSAIFRDFLQCCLEMDVEKRGSAKELLQHQFLKIAKPLSSLTPLMHAAKEATKNNH",
+          "length": 545,
+          "molWeight": 60737,
+          "crc64": "A4861289534C3819",
+          "md5": "BA946E56D60A8838B56F1CAA222D9DC4"
+        },
+        "extraAttributes": {
+          "uniParcId": "UPI0000029A20"
+        }
+      }
+    ],
+    "rat": [
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "P35465",
+        "organism": {
+          "scientificName": "Rattus norvegicus",
+          "commonName": "Rat",
+          "taxonId": 10116,
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Chordata",
+            "Craniata",
+            "Vertebrata",
+            "Euteleostomi",
+            "Mammalia",
+            "Eutheria",
+            "Euarchontoglires",
+            "Glires",
+            "Rodentia",
+            "Myomorpha",
+            "Muroidea",
+            "Muridae",
+            "Murinae",
+            "Rattus"
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "evidences": [
+                {
+                  "evidenceCode": "ECO:0000312",
+                  "source": "RGD",
+                  "id": "3250"
+                }
+              ],
+              "value": "Pak1"
+            }
+          }
+        ],
+        "sequence": {
+          "value": "MSNNGLDVQDKPPAPPMRNTSTMIGAGSKDPGTLNHGSKPLPPNPEEKKKKDRFYRSILAGDKTNKKKEKERPEISLPSDFEHTIHVGFDAVTGEFTGMPEQWARLLQTSNITKSEQKKNPQAVLDVLEFYNSKKTSNSQKYMSFTDKSAEDYNSSNTLNVKTVSETPAVPPVSEDEDDDDDATPPPVIAPRPEHTKSVYTRSVIEPLPVTPTRDVATSPISPTENNTTPPDALTRNTEKQKKKPKMSDEEILEKLRSIVSVGDPKKKYTRFEKIGQGASGTVYTAMDVATGQEVAIKQMNLQQQPKKELIINEILVMRENKNPNIVNYLDSYLVGDELWVVMEYLAGGSLTDVVTETCMDEGQIAAVCRECLQALEFLHSNQVIHRDIKSDNILLGMDGSVKLTDFGFCAQITPEQSKRSTMVGTPYWMAPEVVTRKAYGPKVDIWSLGIMAIEMIEGEPPYLNENPLRALYLIATNGTPELQNPEKLSAIFRDFLNRCLEMDVEKRGSAKELLQHQFLKIAKPLSSLTPLIAAAKEATKNNH",
+          "length": 544,
+          "molWeight": 60578,
+          "crc64": "93BE32D8222F5B7B",
+          "md5": "8A9B85EA80CBD11778A26738EC49CC68"
+        },
+        "extraAttributes": {
+          "uniParcId": "UPI000013121D"
+        }
+      }
+    ],
+    "bovine": [
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "Q08E52",
+        "organism": {
+          "scientificName": "Bos taurus",
+          "commonName": "Bovine",
+          "taxonId": 9913,
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Chordata",
+            "Craniata",
+            "Vertebrata",
+            "Euteleostomi",
+            "Mammalia",
+            "Eutheria",
+            "Laurasiatheria",
+            "Artiodactyla",
+            "Ruminantia",
+            "Pecora",
+            "Bovidae",
+            "Bovinae",
+            "Bos"
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "evidences": [
+                {
+                  "evidenceCode": "ECO:0000250",
+                  "source": "UniProtKB",
+                  "id": "Q13153"
+                }
+              ],
+              "value": "PAK1"
+            }
+          }
+        ],
+        "sequence": {
+          "value": "MSNNGLDIQDKPPAPPMRNTSTMIGAGSKDAGTLNHGSKPLPPNPEEKKKKDRFYRAILPGDKTNKKKEKERPEISLPSDFEHTIHVGFDAVTGEFTGMPEQWARLLQTSNITKSEQKKNPQAVLDVLEFYNSKKTSNSQKYMSFTDKSAEDYNSSNTLNVKAVSETPAVPPVSEDEDDDDDGTPPPVIAPRPEHTKSVYTRSVIEPLPITPTRDVATSPISPTENNTTPPDALTRNTEKQKKKPKMSDEEILEKLRSIVSVGDPKKKYTRFEKIGQGASGTVYTAMDVATGQEVAIKQMNLQQQPKKELIINEILVMRENKNPNIVNYLDSYLVGDELWVVMEYLAGGSLTDVVTETCMDEGQIAAVCRECLQALEFLHSNQVIHRDIKSDNILLGMDGSVKLTDFGFCAQITPEQSKRSTMVGTPYWMAPEVVTRKAYGPKVDIWSLGIMAIEMIEGEPPYLNENPLRALYLIATNGTPELQNPEKLSAIFRDFLNRCLEMDVEKRGSAKELLQHQFLKIAKPLSSLTPLIAAAKEATKNNH",
+          "length": 544,
+          "molWeight": 60546,
+          "crc64": "92A385B77CD46DBF",
+          "md5": "758A55630E1BBA87DED1EDB545629749"
+        },
+        "extraAttributes": {
+          "uniParcId": "UPI000058006C"
+        }
+      }
+    ]
+  },
+  "PAK2": {
+    "human": [
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "Q13177",
+        "organism": {
+          "scientificName": "Homo sapiens",
+          "commonName": "Human",
+          "taxonId": 9606,
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Chordata",
+            "Craniata",
+            "Vertebrata",
+            "Euteleostomi",
+            "Mammalia",
+            "Eutheria",
+            "Euarchontoglires",
+            "Primates",
+            "Haplorrhini",
+            "Catarrhini",
+            "Hominidae",
+            "Homo"
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "value": "PAK2"
+            }
+          }
+        ],
+        "sequence": {
+          "value": "MSDNGELEDKPPAPPVRMSSTIFSTGGKDPLSANHSLKPLPSVPEEKKPRHKIISIFSGTEKGSKKKEKERPEISPPSDFEHTIHVGFDAVTGEFTGMPEQWARLLQTSNITKLEQKKNPQAVLDVLKFYDSNTVKQKYLSFTPPEKDGFPSGTPALNAKGTEAPAVVTEEEDDDEETAPPVIAPRPDHTKSIYTRSVIDPVPAPVGDSHVDGAAKSLDKQKKKTKMTDEEIMEKLRTIVSIGDPKKKYTRYEKIGQGASGTVFTATDVALGQEVAIKQINLQKQPKKELIINEILVMKELKNPNIVNFLDSYLVGDELFVVMEYLAGGSLTDVVTETCMDEAQIAAVCRECLQALEFLHANQVIHRDIKSDNVLLGMEGSVKLTDFGFCAQITPEQSKRSTMVGTPYWMAPEVVTRKAYGPKVDIWSLGIMAIEMVEGEPPYLNENPLRALYLIATNGTPELQNPEKLSPIFRDFLNRCLEMDVEKRGSAKELLQHPFLKLAKPLSSLTPLIMAAKEAMKSNR",
+          "length": 524,
+          "molWeight": 58043,
+          "crc64": "00A7CD15F93D4180",
+          "md5": "8DF8E84EBA129585F62AD70D760B1689"
+        },
+        "extraAttributes": {
+          "uniParcId": "UPI0000141B02"
+        }
+      }
+    ],
+    "mouse": [
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "Q8CIN4",
+        "organism": {
+          "scientificName": "Mus musculus",
+          "commonName": "Mouse",
+          "taxonId": 10090,
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Chordata",
+            "Craniata",
+            "Vertebrata",
+            "Euteleostomi",
+            "Mammalia",
+            "Eutheria",
+            "Euarchontoglires",
+            "Glires",
+            "Rodentia",
+            "Myomorpha",
+            "Muroidea",
+            "Muridae",
+            "Murinae",
+            "Mus",
+            "Mus"
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "value": "Pak2"
+            }
+          }
+        ],
+        "sequence": {
+          "value": "MSDNGELEDKPPAPPVRMSSTIFSTGGKDPLSANHSLKPLPSVPEEKKPRNKIISIFSGTEKGSKKKEKERPEISPPSDFEHTIHVGFDAVTGEFTGMPEQWARLLQTSNITKLEQKKNPQAVLDVLKFYDSNTVKQKYLSFTPPEKDGFPSGTPALNTKGSETSAVVTEEDDDDEDAAPPVIAPRPDHTKSIYTRSVIDPIPAPVGDSNVDSGAKSSDKQKKKAKMTDEEIMEKLRTIVSIGDPKKKYTRYEKIGQGASGTVFTATDVALGQEVAIKQINLQKQPKKELIINEILVMKELKNPNIVNFLDSYLVGDELFVVMEYLAGGSLTDVVTETCMDEAQIAAVCRECLQALEFLHANQVIHRDIKSDNVLLGMEGSVKLTDFGFCAQITPEQSKRSTMVGTPYWMAPEVVTRKAYGPKVDIWSLGIMAIEMVEGEPPYLNENPLRALYLIATNGTPELQNPEKLSPIFRDFLNRCLEMDVEKRGSAKELLQHPFLKLAKPLSSLTPLILAAKEAMKSNR",
+          "length": 524,
+          "molWeight": 57930,
+          "crc64": "D8BDA7B193D41B1B",
+          "md5": "A68139B6D1DD019A022377A1A2758360"
+        },
+        "extraAttributes": {
+          "uniParcId": "UPI0000021FE6"
+        }
+      }
+    ],
+    "rat": [
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "O08874",
+        "organism": {
+          "scientificName": "Rattus norvegicus",
+          "commonName": "Rat",
+          "taxonId": 10116,
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Chordata",
+            "Craniata",
+            "Vertebrata",
+            "Euteleostomi",
+            "Mammalia",
+            "Eutheria",
+            "Euarchontoglires",
+            "Glires",
+            "Rodentia",
+            "Myomorpha",
+            "Muroidea",
+            "Muridae",
+            "Murinae",
+            "Rattus"
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "evidences": [
+                {
+                  "evidenceCode": "ECO:0000312",
+                  "source": "RGD",
+                  "id": "620146"
+                }
+              ],
+              "value": "Pkn2"
+            }
+          }
+        ],
+        "sequence": {
+          "value": "MASNPDRGEILLTELQVDSRPLPFSENVSAVQKLDFSDTIVQQKLDDVKDRIKREIRKELKIKEGAENLRKVTTDKKNLAYVDNILKKSNKKLEELHHKLQELNAHIVVSDPEDYTDCPRTPDTPNSDSRSSTSNNRRLMALQKQLDIELKVKQGAENMIQMYSNGPSKDRKLHGTAQQLLQDNKTKIEVIRMHILQAVLTNELAFDNAKPVISPLELRNGRIIEHHFRIEFAVAEGAKNVMKLLGSGKVTDRKALSEAQARFNESSQKLDLLKYSLEQRLNELPKNHPKSSVVIEELSLVASPTLSPRQSMLSTQNQYSTLSKPAALTGTLEVRLWGAKISWENVPGRSKATSVALPGWSPSENRSSFMSRTSKSKSGSSRNLLKTDDLSNDVCAVLKLDNTVVGQTIWKPISNQSWDQKFTLELDRSRELEISVYWRDWRSLCAVKFLRLEDFLDNQRHGMALYLEPQGTLFAEVTFFNPVIERRPKLQRQKKIFSKQQGKTFLRAPQMNINIATWGRLVRRAIPTVNHSGTFSPQTPVPATVPVVDARTPELAPPASDSTVTKLDFDLEPEAPPAPPRASSLGEIDDSSELRVLDIPGQGSETVFDIENDRNNMRPKSKSEYELNIPDSSRSCWSVGELEDKRSQQRFQFNLQDFRCCAVLGRGHFGKVLLAEYKHTNEMFAIKALKKGDIVARDEVDSLMCEKRIFETVNSVRHPFLVNLFACFQTKEHVCFVMEYAAGGDLMMHIHTDVFSEPRAVFYAACVVLGLQYLHEHKIVYRDLKLDNLLLDTEASVKIADFGLCKEGMGYGDRTSTFCGTPEFLAPEVLTETSYTRAVDWWGLGVLIYEMLVGESPFPGDDEEEVFDSIVNDEVRYPRFLSTEAISIMRRLLRRNPERRLGAGEKDAEDVKKHPFFRLTDWSALLDKKVKPPFVPTIRGREDVSNFDDEFTSEAPILTPPREPRILLEEEQEMFRDFDYVADWC",
+          "length": 985,
+          "molWeight": 112069,
+          "crc64": "AE71D30379715C3D",
+          "md5": "3A55B6FE8F0E3E05DDD168D18DD4EC24"
+        },
+        "extraAttributes": {
+          "uniParcId": "UPI0000EAE022"
+        }
+      },
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "Q64303",
+        "organism": {
+          "scientificName": "Rattus norvegicus",
+          "commonName": "Rat",
+          "taxonId": 10116,
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Chordata",
+            "Craniata",
+            "Vertebrata",
+            "Euteleostomi",
+            "Mammalia",
+            "Eutheria",
+            "Euarchontoglires",
+            "Glires",
+            "Rodentia",
+            "Myomorpha",
+            "Muroidea",
+            "Muridae",
+            "Murinae",
+            "Rattus"
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "value": "Pak2"
+            }
+          }
+        ],
+        "sequence": {
+          "value": "MSDNGELEDKPPAPPVRMSSTIFSTGGKDPLSANHSLKPLPSVPEEKKPRNKIISIFSSTEKGSKKKEKERPEISPPSDFEHTIHVGFDAVTGEFTGMPEQWARLLQTSNITKLEQKKNPQAVLDVLKFYDSNTVKQKYLSFTPPEKDGFPSGTPALNTKGSETSAVVTEEDDDDEDAAPPVIAPRPDHTKSIYTRSVIDPIPAPVGDSNVDSGAKSSDKQKKKAKMTDEEIMEKLRTIVSIGDPKKKYTRYEKIGQGASGTVFTATDVALGQEVAIKQINLQKQPKKELIINEILVMKELKNPNIVNFLDSYLVGDELFVVMEYLAGGSLTDVVTETCMDEAQIAAVCRECLQALEFLHANQVIHRDIKSDNVLLGMEGSVKLTDFGFCAQITPEQSKRSTMVGTPYWMAPEVVTRKAYGPKVDIWSLGIMAIEMVEGEPPYLNENPLRALYLIATNGTPELQNPEKLSPIFRDFLNRCLEMDVEKRGSAKELLQHPFLKLAKPLSSLTPLILAAKEAMKSNR",
+          "length": 524,
+          "molWeight": 57960,
+          "crc64": "A3F2FEE81C8D4294",
+          "md5": "DB392EFAC14C9E68EE39022A34D34CC3"
+        },
+        "extraAttributes": {
+          "uniParcId": "UPI0000131222"
+        }
+      }
+    ]
+  },
+  "BAIAP2": {
+    "human": [
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "Q9UQB8",
+        "organism": {
+          "scientificName": "Homo sapiens",
+          "commonName": "Human",
+          "taxonId": 9606,
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Chordata",
+            "Craniata",
+            "Vertebrata",
+            "Euteleostomi",
+            "Mammalia",
+            "Eutheria",
+            "Euarchontoglires",
+            "Primates",
+            "Haplorrhini",
+            "Catarrhini",
+            "Hominidae",
+            "Homo"
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "evidences": [
+                {
+                  "evidenceCode": "ECO:0000303",
+                  "source": "PubMed",
+                  "id": "10343108"
+                },
+                {
+                  "evidenceCode": "ECO:0000312",
+                  "source": "HGNC",
+                  "id": "HGNC:947"
+                }
+              ],
+              "value": "BAIAP2"
+            }
+          }
+        ],
+        "sequence": {
+          "value": "MSLSRSEEMHRLTENVYKTIMEQFNPSLRNFIAMGKNYEKALAGVTYAAKGYFDALVKMGELASESQGSKELGDVLFQMAEVHRQIQNQLEEMLKSFHNELLTQLEQKVELDSRYLSAALKKYQTEQRSKGDALDKCQAELKKLRKKSQGSKNPQKYSDKELQYIDAISNKQGELENYVSDGYKTALTEERRRFCFLVEKQCAVAKNSAAYHSKGKELLAQKLPLWQQACADPSKIPERAVQLMQQVASNGATLPSALSASKSNLVISDPIPGAKPLPVPPELAPFVGRMSAQESTPIMNGVTGPDGEDYSPWADRKAAQPKSLSPPQSQSKLSDSYSNTLPVRKSVTPKNSYATTENKTLPRSSSMAAGLERNGRMRVKAIFSHAAGDNSTLLSFKEGDLITLLVPEARDGWHYGESEKTKMRGWFPFSYTRVLDSDGSDRLHMSLQQGKSSSTGNLLDKDDLAIPPPDYGAASRAFPAQTASGFKQRPYSVAVPAFSQGLDDYGARSMSRNPFAHVQLKPTVTNDRCDLSAQGPEGREHGDGSARTLAGR",
+          "length": 552,
+          "molWeight": 60868,
+          "crc64": "3B9EDC6405DCC99D",
+          "md5": "3596C83F9D18E2BADD6541208690314B"
+        },
+        "extraAttributes": {
+          "uniParcId": "UPI000000D762"
+        }
+      }
+    ],
+    "mouse": [
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "Q8BKX1",
+        "organism": {
+          "scientificName": "Mus musculus",
+          "commonName": "Mouse",
+          "taxonId": 10090,
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Chordata",
+            "Craniata",
+            "Vertebrata",
+            "Euteleostomi",
+            "Mammalia",
+            "Eutheria",
+            "Euarchontoglires",
+            "Glires",
+            "Rodentia",
+            "Myomorpha",
+            "Muroidea",
+            "Muridae",
+            "Murinae",
+            "Mus",
+            "Mus"
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "evidences": [
+                {
+                  "evidenceCode": "ECO:0000312",
+                  "source": "MGI",
+                  "id": "MGI:2137336"
+                }
+              ],
+              "value": "Baiap2"
+            }
+          }
+        ],
+        "sequence": {
+          "value": "MSLSRSEEMHRLTENVYKTIMEQFNPSLRNFIAMGKNYEKALAGVTFAAKGYFDALVKMGELASESQGSKELGDVLFQMAEVHRQIQNQLEETLKSFHNELLTQLEQKVELDSRYLSAALKKYQTEQRSKGDALDKCQAELKKLRKKSQGSKNPQKYSDKELQYIDAISNKQGELENYVSDGYKTALTEERRRFCFLVEKQCAVAKNSAAYHSKGKELLAQKLPLWQQACADPNKIPDRAVQLMQQMANSNGSILPSALSASKSNLVISDPIPGAKPLPVPPELAPFVGRMSAQENVPVMNGVAGPDSEDYNPWADRKAAQPKSLSPPQSQSKLSDSYSNTLPVRKSVTPKNSYATTENKTLPRSSSMAAGLERNGRMRVKAIFSHAAGDNSTLLSFKEGDLITLLVPEARDGWHYGESEKTKMRGWFPFSYTRVLDSDGSDRLHMSLQQGKSSSTGNLLDKDDLALPPPDYGTSSRAFPTQTAGTFKQRPYSVAVPAFSQGLDDYGARSVSRNPFANVHLKPTVTNDRSAPLLS",
+          "length": 535,
+          "molWeight": 59237,
+          "crc64": "45B4C660FBB07F72",
+          "md5": "2A4A59F5A1AB05074C673272033C53CE"
+        },
+        "extraAttributes": {
+          "uniParcId": "UPI000024DCD6"
+        }
+      }
+    ],
+    "rat": [
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "Q6GMN2",
+        "organism": {
+          "scientificName": "Rattus norvegicus",
+          "commonName": "Rat",
+          "taxonId": 10116,
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Chordata",
+            "Craniata",
+            "Vertebrata",
+            "Euteleostomi",
+            "Mammalia",
+            "Eutheria",
+            "Euarchontoglires",
+            "Glires",
+            "Rodentia",
+            "Myomorpha",
+            "Muroidea",
+            "Muridae",
+            "Murinae",
+            "Rattus"
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "value": "Baiap2"
+            }
+          }
+        ],
+        "sequence": {
+          "value": "MSLSRSEEMHRLTENVYKTIMEQFNPSLRNFIAMGKNYEKALAGVTFAAKGYFDALVKMGELASESQGSKELGDVLFQMAEVHRQIQNQLEEMLKAFHNELLTQLEQKVELDSRYLSAALKKYQTEQRSKGDALDKCQAELKKLRKKSQGSKNPQKYSDKELQYIDAISNKQGELENYVSDGYKTALTEERRRFCFLVEKQCAVAKNSAAYHSKGKELLAQKLPLWQQACADPNKIPDRAAQLMQQMANSNGSILPSALSASKSNLVISDPIPGAKPLPVPPELAPFVGRMSAQENVPVMNGVAGADSEDYNPWADRKAAQPKSLSPPQSQSKLSDSYSNTLPVRKSVTPKNSYATTENKTLPRSSSMAAGLERNGRMRVKAIFSHAAGDNSTLLSFKEGDLITLLVPEARDGWHYGESEKTKMRGWFPFSYTRVLDSDGSDRLHMSLQQGKSSSTGNLLDKDDLALPPPDYGTSSRAFPSQTAGTFKQRPYSVAVPAFSQGLDDYGARSVSRNPFANVHLKPTVTNDRSAPLLS",
+          "length": 535,
+          "molWeight": 59183,
+          "crc64": "606CED16E5DFD212",
+          "md5": "E9019EE858FA28EC7B975CA41EC64688"
+        },
+        "extraAttributes": {
+          "uniParcId": "UPI00003B59DD"
+        }
+      }
+    ],
+    "bovine": [
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "Q5EAD0",
+        "organism": {
+          "scientificName": "Bos taurus",
+          "commonName": "Bovine",
+          "taxonId": 9913,
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Chordata",
+            "Craniata",
+            "Vertebrata",
+            "Euteleostomi",
+            "Mammalia",
+            "Eutheria",
+            "Laurasiatheria",
+            "Artiodactyla",
+            "Ruminantia",
+            "Pecora",
+            "Bovidae",
+            "Bovinae",
+            "Bos"
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "value": "BAIAP2"
+            }
+          }
+        ],
+        "sequence": {
+          "value": "MSLSRSEEMHRLTENVYKTIMEQFNPSLRNFIAMGKNYEKALAGVTYAAKGYFDALVKMGELASESQGSKELGDVLFQMAEVHRQIQNQLEEMLKSFHNELLTQLEQKVELDSRYLSAALKKYQTEQRSKGDALDKCQAELKKLRKKSQGSKNPQKYSDKELQYIDAIGNKQGELESYVSDGYKTALTEERRRFCFLVEKQCAVAKNSAAYHSKGKELLAQKLPLWQQACADPNKIPDRAVQLMQQMGNSNGSILPSGLSASKSNLVISDPIPGAKPLPVPPELAPFVGRLSAQENAPVMNGVSGPDSEDYNPWADRKATQPKSTSPPQSQSKLSDSYSNTLPVRKSVAPKNSYATTENKTLPRSSSMAAGLERNGRMRVKAIFSHAAGDNSTLLSFKEGDLITLLVPEARDGWHYGESEKTKMRGWFPFSYTRVLDNDGGDRLHMSLQQGKSSSTGNLLDKEDLALPPPDYGTSSRAFPTQTAGAFKQRPYSVAVPAFSQGLDDYGARAVSSADVEVARF",
+          "length": 521,
+          "molWeight": 57566,
+          "crc64": "283D43FE6B9FD1D7",
+          "md5": "B8DB697AA6C24E9BEE098E8588C47544"
+        },
+        "extraAttributes": {
+          "uniParcId": "UPI00004CEAB5"
+        }
+      }
+    ]
+  },
+  "RAP1GDS1": {
+    "human": [
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "P52306",
+        "organism": {
+          "scientificName": "Homo sapiens",
+          "commonName": "Human",
+          "taxonId": 9606,
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Chordata",
+            "Craniata",
+            "Vertebrata",
+            "Euteleostomi",
+            "Mammalia",
+            "Eutheria",
+            "Euarchontoglires",
+            "Primates",
+            "Haplorrhini",
+            "Catarrhini",
+            "Hominidae",
+            "Homo"
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "evidences": [
+                {
+                  "evidenceCode": "ECO:0000303",
+                  "source": "Reference",
+                  "id": "Ref.3"
+                }
+              ],
+              "value": "RAP1GDS1"
+            }
+          }
+        ],
+        "sequence": {
+          "value": "MDNLSDTLKKLKITAVDKTEDSLEGCLDCLLQALAQNNTETSEKIQASGILQLFASLLTPQSSCKAKVANIIAEVAKNEFMRIPCVDAGLISPLVQLLNSKDQEVLLQTGRALGNICYDSHEGRSAVDQAGGAQIVIDHLRSLCSITDPANEKLLTVFCGMLMNYSNENDSLQAQLINMGVIPTLVKLLGIHCQNAALTEMCLVAFGNLAELESSKEQFASTNIAEELVKLFKKQIEHDKREMIFEVLAPLAENDAIKLQLVEAGLVECLLEIVQQKVDSDKEDDITELKTGSDLMVLLLLGDESMQKLFEGGKGSVFQRVLSWIPSNNHQLQLAGALAIANFARNDANCIHMVDNGIVEKLMDLLDRHVEDGNVTVQHAALSALRNLAIPVINKAKMLSAGVTEAVLKFLKSEMPPVQFKLLGTLRMLIDAQAEAAEQLGKNVKLVERLVEWCEAKDHAGVMGESNRLLSALIRHSKSKDVIKTIVQSGGIKHLVTMATSEHVIMQNEALVALALIAALELGTAEKDLESAKLVQILHRLLADERSAPEIKYNSMVLICALMGSECLHKEVQDLAFLDVVSKLRSHENKSVAQQASLTEQRLTVES",
+          "length": 607,
+          "molWeight": 66317,
+          "crc64": "ED0F359DFA3F0510",
+          "md5": "E779D2B78E2ACF35853911A6E71C8348"
+        },
+        "extraAttributes": {
+          "uniParcId": "UPI000020B1F1"
+        }
+      }
+    ],
+    "mouse": [
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "E9Q912",
+        "organism": {
+          "scientificName": "Mus musculus",
+          "commonName": "Mouse",
+          "taxonId": 10090,
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Chordata",
+            "Craniata",
+            "Vertebrata",
+            "Euteleostomi",
+            "Mammalia",
+            "Eutheria",
+            "Euarchontoglires",
+            "Glires",
+            "Rodentia",
+            "Myomorpha",
+            "Muroidea",
+            "Muridae",
+            "Murinae",
+            "Mus",
+            "Mus"
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "evidences": [
+                {
+                  "evidenceCode": "ECO:0000312",
+                  "source": "MGI",
+                  "id": "MGI:2385189"
+                }
+              ],
+              "value": "Rap1gds1"
+            }
+          }
+        ],
+        "sequence": {
+          "value": "MDNLSDTLKKLKITAADRTEGSLEGCLDCLLQALAQNNAETSEKIQGSGILQLFANLLTPQASCTAKVADIIAEVAKNEFMRIPCVDAGLISPLVQLLNSKDQEVLLQTGRALGNICYDSHEGRSAVDQAGGAQIVIDHLRSLCGRTDPASEKLMTVFCGMLMNYSNENDSLQAQLISMGVIPTLVKLLGIHCHNAALTEMCLVAFGNLAELESSKEQFASTNIAEELVKLFKKQIEHDKREMIFEVLAPLAENDAIKLQLVEAGLVECLLEIVQQKVDSNKEDDVAELKTASDLMVLLLLGDESMQKLFEGGKGSVFQRVLSWIPSNNHQLQLAGALAIANFARNDGNCIHMVDNGIVEKLMDLLDRHVEDGNVTVQHAALSALRNLAIPVVNKAKMLSAGVTETVLKFLKSEMPPVQFKLLGTLRMLIDAQAEAAEQLGKNAKLVERLVEWCEAKDHAGVMGESNRLLSALIRHSKSKDVIKTIVQSGGIKHLVTMATSEHVIMQNEALVALALIAALELGPAEKDLASAQLVQILHRLLADERSAPEIKYNSMVLICALMGSESLYKEVQDLAFLDVVSKLRSHENKSVAQQASLTEQRLTVES",
+          "length": 607,
+          "molWeight": 66076,
+          "crc64": "1EED21A2C526A17A",
+          "md5": "BC98C491C8C838499E9D6256C87F0256"
+        },
+        "extraAttributes": {
+          "uniParcId": "UPI0000D7D6F1"
+        }
+      }
+    ],
+    "bovine": [
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "Q04173",
+        "organism": {
+          "scientificName": "Bos taurus",
+          "commonName": "Bovine",
+          "taxonId": 9913,
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Chordata",
+            "Craniata",
+            "Vertebrata",
+            "Euteleostomi",
+            "Mammalia",
+            "Eutheria",
+            "Laurasiatheria",
+            "Artiodactyla",
+            "Ruminantia",
+            "Pecora",
+            "Bovidae",
+            "Bovinae",
+            "Bos"
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "value": "RAP1GDS1"
+            }
+          }
+        ],
+        "sequence": {
+          "value": "MDNLSDTLKKLKITAVDRTDDSLEGCLDCLLQALTQNNMETSEKIQGSGILQVFASLLIPQSSCTAKVANVIAEIAKNEFMRIPCVDAGLISPLVQLLNSKDQEVLLQTGRALGNICYDSHEGRSAVDQAGGAQIVVDHLRSLCSKTDPASEKLLTVFCGMLMNYSNEKNDSLQAQLINMGVIPTLVKLLGIHCQKAALTEMCLVAFGNLAELESSKEQFASTNIAEELVKLFKKQIEHDKREMVFEVLAPLAENDAIKLQLVESGLVECLLEIVQQKVDSDKEEDIAELKTASDLMVLLLLGDESMQKLFEGGKGNVFQRVLSWIPSNNHQLQLAGALAIANFARNDGNCIHMVDNGIVEKLMDLLDRHVEDGNVTVQHAALSCLRNLAIPVVNKAKMLSAGVTEAVLKFLKSEMPPVQFKLLGTLRMLIDAQAEAAEQLGKNVKLVERLVEWCEAKDHAGVMGESNRLLSALIRHSKSKDVIKTIVQSGGIKHLVTMATSEHVIMQNEALVALALIAALELGTAEKDLESAQLVQILHRLLADERSAPEIKYNSMVLICALMGSESLHKEVQDLAFLDVVSKLRSHENKSVAQQASLTEQRLAVES",
+          "length": 608,
+          "molWeight": 66449,
+          "crc64": "208420DE8D18B9F5",
+          "md5": "D8CAFF3F0819C1EB44727A18F060A469"
+        },
+        "extraAttributes": {
+          "uniParcId": "UPI001F55AA59"
+        }
+      }
+    ]
+  },
+  "NCF2": {
+    "human": [
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "P19878",
+        "organism": {
+          "scientificName": "Homo sapiens",
+          "commonName": "Human",
+          "taxonId": 9606,
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Chordata",
+            "Craniata",
+            "Vertebrata",
+            "Euteleostomi",
+            "Mammalia",
+            "Eutheria",
+            "Euarchontoglires",
+            "Primates",
+            "Haplorrhini",
+            "Catarrhini",
+            "Hominidae",
+            "Homo"
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "evidences": [
+                {
+                  "evidenceCode": "ECO:0000312",
+                  "source": "HGNC",
+                  "id": "HGNC:7661"
+                }
+              ],
+              "value": "NCF2"
+            }
+          }
+        ],
+        "sequence": {
+          "value": "MSLVEAISLWNEGVLAADKKDWKGALDAFSAVQDPHSRICFNIGCMYTILKNMTEAEKAFTRSINRDKHLAVAYFQRGMLYYQTEKYDLAIKDLKEALIQLRGNQLIDYKILGLQFKLFACEVLYNIAFMYAKKEEWKKAEEQLALATSMKSEPRHSKIDKAMECVWKQKLYEPVVIPVGKLFRPNERQVAQLAKKDYLGKATVVASVVDQDSFSGFAPLQPQAAEPPPRPKTPEIFRALEGEAHRVLFGFVPETKEELQVMPGNIVFVLKKGNDNWATVMFNGQKGLVPCNYLEPVELRIHPQQQPQEESSPQSDIPAPPSSKAPGRPQLSPGQKQKEEPKEVKLSVPMPYTLKVHYKYTVVMKTQPGLPYSQVRDMVSKKLELRLEHTKLSYRPRDSNELVPLSEDSMKDAWGQVKNYCLTLWCENTVGDQGFPDEPKESEKADANNQTTEPQLKKGSQVEALFSYEATQPEDLEFQEGDIILVLSKVNEEWLEGECKGKVGIFPKVFVEDCATTDLESTRREV",
+          "length": 526,
+          "molWeight": 59762,
+          "crc64": "EC136766E1915376",
+          "md5": "B5089A9725BD3C15A66BE8E35106BE55"
+        },
+        "extraAttributes": {
+          "uniParcId": "UPI0000000A07"
+        }
+      }
+    ],
+    "mouse": [
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "O70145",
+        "organism": {
+          "scientificName": "Mus musculus",
+          "commonName": "Mouse",
+          "taxonId": 10090,
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Chordata",
+            "Craniata",
+            "Vertebrata",
+            "Euteleostomi",
+            "Mammalia",
+            "Eutheria",
+            "Euarchontoglires",
+            "Glires",
+            "Rodentia",
+            "Myomorpha",
+            "Muroidea",
+            "Muridae",
+            "Murinae",
+            "Mus",
+            "Mus"
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "evidences": [
+                {
+                  "evidenceCode": "ECO:0000312",
+                  "source": "MGI",
+                  "id": "MGI:97284"
+                }
+              ],
+              "value": "Ncf2"
+            }
+          }
+        ],
+        "sequence": {
+          "value": "MSLAEAIRLWNEGVLAADKKDWKGALEAFSEVQDPHSRICFNIGCVNTILENLQAAEQAFTKSINRDKHSAVAYFQRGMLYYRMEKYDLAIKDLKEALTQLRGNQLIDYKILGLQFKLFACEVLYNIALMHAKKEEWKKAEEQLALATNMKSEPRHSKIDKAMESIWKQKLFEPVVIPVGRLFRPNERQVAQLAKKDYLGKATVVASVVHQDNFSGFAPLQPQSAEPPPRPKTPEIFRALEGEAHRVLFGFVPETPEELQVMPGNIVFVLKKGSDNWATVMFNGQKGLVPCNYLEPVELRIHPQSQPQEDTSPESDIPPPPNSSPPGRLQLSPGHKQKEPKELKLSVPMPYMLKVHYKYTVVMETRLGLPYSQLRNMVSKKLALSPEHTKLSYRRRDSHELLLLSEESMKDAWGQVKNYCLTLWCEHTVGDQGLIDEPIQRENSDASKQTTEPQPKEGTQVVAIFSYEAAQPEDLEFVEGDVILVLSHVNEEWLEGECKGKVGIFPKAFVEGCAAKNLEGIPREV",
+          "length": 525,
+          "molWeight": 59485,
+          "crc64": "663DB6B52D790F76",
+          "md5": "133B12D7C3FED577DD792FC50E7B1E8E"
+        },
+        "extraAttributes": {
+          "uniParcId": "UPI0000022901"
+        }
+      }
+    ],
+    "rat": [
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "A7E3N2",
+        "organism": {
+          "scientificName": "Rattus norvegicus",
+          "commonName": "Rat",
+          "taxonId": 10116,
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Chordata",
+            "Craniata",
+            "Vertebrata",
+            "Euteleostomi",
+            "Mammalia",
+            "Eutheria",
+            "Euarchontoglires",
+            "Glires",
+            "Rodentia",
+            "Myomorpha",
+            "Muroidea",
+            "Muridae",
+            "Murinae",
+            "Rattus"
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "evidences": [
+                {
+                  "evidenceCode": "ECO:0000312",
+                  "source": "RGD",
+                  "id": "1309424"
+                }
+              ],
+              "value": "Ncf2"
+            }
+          }
+        ],
+        "sequence": {
+          "value": "MSLAEAIRLWNEGVQAADKKDWKGALEAFSEVQDPHSRICFNIGCMYTILDNLQEAEQAFTKSINRDKHLAVAYFQRGMLYYSMEKYRPASVGRKAALLFLGSYNLVARIIVGYPLSPGKVLYNIALMHAKKEEWKKAEEQLALATNMKSEPRHSKIDKAMESIWKRCPTSHLPLDPPQVTMALWFEEGGVGKRSVVASVVHQDNFSGFAPLQPQSAEPPPRPKTPEIFRALEGEAHRVLFGFVPETPEELQVMPGNIVFVLKKGSDNWATVMFNGQKGLVPCNYLEPVELRIHPQSQPQEDTSLESDIPPPPNSSPPERLQLSPGWCQQLGPLRCPPFLLHQEVKRSVPMPYMLKVHYKYTVVMETQLGLPYSQLRNMVSKKLELLPEHTKLSYQRRDSPELLLLSEESMKDAWAQVKNYCLTLWCEHTVGDQGFVDEPKEKENSDADNRTTEPQPKEGTQVVAIFSYDATQPEDLEFVEGDVILVLSHVNEEWLEGECKGKIGIFPKAFVEGCAAKNLEGTPREV",
+          "length": 527,
+          "molWeight": 59573,
+          "crc64": "E025D50A0BA222E5",
+          "md5": "2D43A49B67564F8B58713470123A3AE6"
+        },
+        "extraAttributes": {
+          "uniParcId": "UPI000050178E"
+        }
+      }
+    ],
+    "bovine": [
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "O77775",
+        "organism": {
+          "scientificName": "Bos taurus",
+          "commonName": "Bovine",
+          "taxonId": 9913,
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Chordata",
+            "Craniata",
+            "Vertebrata",
+            "Euteleostomi",
+            "Mammalia",
+            "Eutheria",
+            "Laurasiatheria",
+            "Artiodactyla",
+            "Ruminantia",
+            "Pecora",
+            "Bovidae",
+            "Bovinae",
+            "Bos"
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "evidences": [
+                {
+                  "evidenceCode": "ECO:0000250",
+                  "source": "UniProtKB",
+                  "id": "P19878"
+                }
+              ],
+              "value": "NCF2"
+            }
+          }
+        ],
+        "sequence": {
+          "value": "MSLAEAISLWNEGVLAADKKDWKGALDAFTGVQDPHSRICFNVGCIYTILGNLPEAEKAFTKSINRDKHLAVSYFQRGMLYYQMEKYDSAIKDLKEALTQLRGNQLIDYKILGLQFKLFACEVLYNIAFMYAKREEWKKAEEHLALAVSMKSEPRHSKIDRAMESVWKQKLYEPVVIPVGRLFRPNEKQVAQLVKKDYLGKATVVASVVDQDSFSGFAPLQPQAAEPPPRPKTPEIFRALEGEAHRVLFGFVPETPEELQVMPGNIVFVLKKGNDNWATVMFNGQKGLVPCNYLEPVELRIHPQQQPQEETSLESDIPAPPSSSAPGRPQLSPGQKGKEEPKQEIKLSVPKSYTLKVHYKYTVVMETQFRLPYSQVRDMVAKKLDLLPEHTKLSYRRQDSNELVPLSEFSMKDAWAQVKNYCLTLWCENTVGDQGFPDEPEESKKSDANNQTTEPELKEGSKVVALFSYEATQPEDLEFLEGDVILVISTVNEQWLEGECKGKVGIFPKAFVEQHPTTDLESTPGRV",
+          "length": 527,
+          "molWeight": 59663,
+          "crc64": "430D33FE1DF68BD1",
+          "md5": "A6889FA9B7AB032B49E4922E6D862673"
+        },
+        "extraAttributes": {
+          "uniParcId": "UPI000012FE3A"
+        }
+      }
+    ]
+  },
+  "ARHGDIA": {
+    "human": [
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "P52565",
+        "organism": {
+          "scientificName": "Homo sapiens",
+          "commonName": "Human",
+          "taxonId": 9606,
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Chordata",
+            "Craniata",
+            "Vertebrata",
+            "Euteleostomi",
+            "Mammalia",
+            "Eutheria",
+            "Euarchontoglires",
+            "Primates",
+            "Haplorrhini",
+            "Catarrhini",
+            "Hominidae",
+            "Homo"
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "value": "ARHGDIA"
+            }
+          }
+        ],
+        "sequence": {
+          "value": "MAEQEPTAEQLAQIAAENEEDEHSVNYKPPAQKSIQEIQELDKDDESLRKYKEALLGRVAVSADPNVPNVVVTGLTLVCSSAPGPLELDLTGDLESFKKQSFVLKEGVEYRIKISFRVNREIVSGMKYIQHTYRKGVKIDKTDYMVGSYGPRAEEYEFLTPVEEAPKGMLARGSYSIKSRFTDDDKTDHLSWEWNLTIKKDWKD",
+          "length": 204,
+          "molWeight": 23207,
+          "crc64": "59CB6F42E3B3BCCA",
+          "md5": "AE1D04531535D088E9CF49153A3DF440"
+        },
+        "extraAttributes": {
+          "uniParcId": "UPI0000110BD8"
+        }
+      }
+    ],
+    "mouse": [
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "Q99PT1",
+        "organism": {
+          "scientificName": "Mus musculus",
+          "commonName": "Mouse",
+          "taxonId": 10090,
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Chordata",
+            "Craniata",
+            "Vertebrata",
+            "Euteleostomi",
+            "Mammalia",
+            "Eutheria",
+            "Euarchontoglires",
+            "Glires",
+            "Rodentia",
+            "Myomorpha",
+            "Muroidea",
+            "Muridae",
+            "Murinae",
+            "Mus",
+            "Mus"
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "value": "Arhgdia"
+            }
+          }
+        ],
+        "sequence": {
+          "value": "MAEQEPTAEQLAQIAAENEEDEHSVNYKPPAQKSIQEIQELDKDDESLRKYKEALLGRVAVSADPNVPNVIVTRLTLVCSTAPGPLELDLTGDLESFKKQSFVLKEGVEYRIKISFRVNREIVSGMKYIQHTYRKGVKIDKTDYMVGSYGPRAEEYEFLTPMEEAPKGMLARGSYNIKSRFTDDDKTDHLSWEWNLTIKKEWKD",
+          "length": 204,
+          "molWeight": 23407,
+          "crc64": "8ACE6F4456D842D8",
+          "md5": "03B5D4FCC3BE6D763C5D355A0DEBFBC4"
+        },
+        "extraAttributes": {
+          "uniParcId": "UPI0000004118"
+        }
+      }
+    ],
+    "rat": [
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "Q5XI73",
+        "organism": {
+          "scientificName": "Rattus norvegicus",
+          "commonName": "Rat",
+          "taxonId": 10116,
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Chordata",
+            "Craniata",
+            "Vertebrata",
+            "Euteleostomi",
+            "Mammalia",
+            "Eutheria",
+            "Euarchontoglires",
+            "Glires",
+            "Rodentia",
+            "Myomorpha",
+            "Muroidea",
+            "Muridae",
+            "Murinae",
+            "Rattus"
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "evidences": [
+                {
+                  "evidenceCode": "ECO:0000312",
+                  "source": "RGD",
+                  "id": "1359547"
+                }
+              ],
+              "value": "Arhgdia"
+            }
+          }
+        ],
+        "sequence": {
+          "value": "MAEQEPTAEQLAQIAAENEEDEHSVNYKPPAQKSIQEIQELDKDDESLRKYKEALLGRVAVSADPNVPNVIVTRLTLVCSTAPGPLELDLTGDLESFKKQSFVLKEGVEYRIKISFRVNREIVSGMKYIQHTYRKGVKIDKTDYMVGSYGPRAEEYEFLTPMEEAPKGMLARGSYNIKSRFTDDDKTDHLSWEWNLTIKKEWKD",
+          "length": 204,
+          "molWeight": 23407,
+          "crc64": "8ACE6F4456D842D8",
+          "md5": "03B5D4FCC3BE6D763C5D355A0DEBFBC4"
+        },
+        "extraAttributes": {
+          "uniParcId": "UPI0000004118"
+        }
+      }
+    ],
+    "bovine": [
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "P19803",
+        "organism": {
+          "scientificName": "Bos taurus",
+          "commonName": "Bovine",
+          "taxonId": 9913,
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Chordata",
+            "Craniata",
+            "Vertebrata",
+            "Euteleostomi",
+            "Mammalia",
+            "Eutheria",
+            "Laurasiatheria",
+            "Artiodactyla",
+            "Ruminantia",
+            "Pecora",
+            "Bovidae",
+            "Bovinae",
+            "Bos"
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "value": "ARHGDIA"
+            }
+          }
+        ],
+        "sequence": {
+          "value": "MAEQEPTAEQLAQIAAENEEDEHSVNYKPPAQKSIQEIQELDKDDESLRKYKEALLGRVAVSADPNVPNVVVTRLTLVCSTAPGPLELDLTGDLESFKKQSFVLKEGVEYRIKISFRVNREIVSGMKYIQHTYRKGVKIDKTDYMVGSYGPRAEEYEFLTPMEEAPKGMLARGSYNIKSRFTDDDRTDHLSWEWNLTIKKEWKD",
+          "length": 204,
+          "molWeight": 23421,
+          "crc64": "49CE7DEB05D271CA",
+          "md5": "482ABD84A7EA99E177DDDFB221F5263A"
+        },
+        "extraAttributes": {
+          "uniParcId": "UPI000012B3A0"
+        }
+      }
+    ]
+  },
+  "ARFIP2": {
+    "human": [
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "P53365",
+        "organism": {
+          "scientificName": "Homo sapiens",
+          "commonName": "Human",
+          "taxonId": 9606,
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Chordata",
+            "Craniata",
+            "Vertebrata",
+            "Euteleostomi",
+            "Mammalia",
+            "Eutheria",
+            "Euarchontoglires",
+            "Primates",
+            "Haplorrhini",
+            "Catarrhini",
+            "Hominidae",
+            "Homo"
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "evidences": [
+                {
+                  "evidenceCode": "ECO:0000303",
+                  "source": "PubMed",
+                  "id": "30917996"
+                },
+                {
+                  "evidenceCode": "ECO:0000312",
+                  "source": "HGNC",
+                  "id": "HGNC:17160"
+                }
+              ],
+              "value": "ARFIP2"
+            }
+          }
+        ],
+        "sequence": {
+          "value": "MTDGILGKAATMEIPIHGNGEARQLPEDDGLEQDLQQVMVSGPNLNETSIVSGGYGGSGDGLIPTGSGRHPSHSTTPSGPGDEVARGIAGEKFDIVKKWGINTYKCTKQLLSERFGRGSRTVDLELELQIELLRETKRKYESVLQLGRALTAHLYSLLQTQHALGDAFADLSQKSPELQEEFGYNAETQKLLCKNGETLLGAVNFFVSSINTLVTKTMEDTLMTVKQYEAARLEYDAYRTDLEELSLGPRDAGTRGRLESAQATFQAHRDKYEKLRGDVAIKLKFLEENKIKVMHKQLLLFHNAVSAYFAGNQKQLEQTLQQFNIKLRPPGAEKPSWLEEQ",
+          "length": 341,
+          "molWeight": 37856,
+          "crc64": "AB8D224430D8E213",
+          "md5": "882ED6880E293727ED5DFC69C097FB3A"
+        },
+        "extraAttributes": {
+          "uniParcId": "UPI000012566A"
+        }
+      }
+    ],
+    "mouse": [
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "Q8K221",
+        "organism": {
+          "scientificName": "Mus musculus",
+          "commonName": "Mouse",
+          "taxonId": 10090,
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Chordata",
+            "Craniata",
+            "Vertebrata",
+            "Euteleostomi",
+            "Mammalia",
+            "Eutheria",
+            "Euarchontoglires",
+            "Glires",
+            "Rodentia",
+            "Myomorpha",
+            "Muroidea",
+            "Muridae",
+            "Murinae",
+            "Mus",
+            "Mus"
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "evidences": [
+                {
+                  "evidenceCode": "ECO:0000312",
+                  "source": "MGI",
+                  "id": "MGI:1924182"
+                }
+              ],
+              "value": "Arfip2"
+            }
+          }
+        ],
+        "sequence": {
+          "value": "MTDGILGKAATMEIPIHGNGEAGQLPEDDGLEQDLQQVMVSGPNLNETSIVSGGYGGSGDGLIPTGSGRHPSHSTSPSGPGDEVARGIAGEKFDIVKKWGINTYKCTKQLLSERFGRGSRTVDLELELQIELLRETKRKYESVLQLGRALTAHLYSLLQTQHALGDAFADLSQKSPELQEEFGYNAETQKLLCKNGETLLGAVNFFVSSINTLVTKTMEDTLMTVKQYEAARLEYDAYRTDLEELSLGPRDAGTRGRLESAQATFQTHRDKYEKLRGDVAIKLKFLEENKIKVMHKQLLLFHNAVSAYFAGNQKQLEQTLQQFNIKLRPPGAEKPSWLEEQ",
+          "length": 341,
+          "molWeight": 37773,
+          "crc64": "AA3BE39EF0C75037",
+          "md5": "46D51EDDEE42A3434567E78CD55B7FBD"
+        },
+        "extraAttributes": {
+          "uniParcId": "UPI000002361B"
+        }
+      }
+    ],
+    "rat": [
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "Q6AY65",
+        "organism": {
+          "scientificName": "Rattus norvegicus",
+          "commonName": "Rat",
+          "taxonId": 10116,
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Chordata",
+            "Craniata",
+            "Vertebrata",
+            "Euteleostomi",
+            "Mammalia",
+            "Eutheria",
+            "Euarchontoglires",
+            "Glires",
+            "Rodentia",
+            "Myomorpha",
+            "Muroidea",
+            "Muridae",
+            "Murinae",
+            "Rattus"
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "evidences": [
+                {
+                  "evidenceCode": "ECO:0000312",
+                  "source": "RGD",
+                  "id": "1303204"
+                }
+              ],
+              "value": "Arfip2"
+            }
+          }
+        ],
+        "sequence": {
+          "value": "MTDGILGKAATMEIPIHGNGEAGQLPEDDGLEQDLQQVMVSGPNLNETSIVSGGYGGSGDGLIPTGSGRHPSHSTSPSGPGDEVARGIAGEKFDIVKKWGINTYKCTKQLLSERFGRGSRTVDLELELQIELLRETKRKYESVLQLGRALTAHLYSLLQTQHALGDAFADLSQKSPELQEEFGYNAETQKLLCKNGETLLGAVNFFVSSINTLVTKTMEDTLMTVKQYEAARLEYDAYRTDLEELSLGPRDAGTRGRLESAQATFQTHRDKYEKLRGDVAIKLKFLEENKIKVMHKQLLLFHNAVSAYFAGNQKQLEQTLQQFNIKLRPPGAEKPSWLEEQ",
+          "length": 341,
+          "molWeight": 37773,
+          "crc64": "AA3BE39EF0C75037",
+          "md5": "46D51EDDEE42A3434567E78CD55B7FBD"
+        },
+        "extraAttributes": {
+          "uniParcId": "UPI000002361B"
+        }
+      }
+    ],
+    "bovine": [
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "Q3ZCL5",
+        "organism": {
+          "scientificName": "Bos taurus",
+          "commonName": "Bovine",
+          "taxonId": 9913,
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Chordata",
+            "Craniata",
+            "Vertebrata",
+            "Euteleostomi",
+            "Mammalia",
+            "Eutheria",
+            "Laurasiatheria",
+            "Artiodactyla",
+            "Ruminantia",
+            "Pecora",
+            "Bovidae",
+            "Bovinae",
+            "Bos"
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "evidences": [
+                {
+                  "evidenceCode": "ECO:0000250",
+                  "source": "UniProtKB",
+                  "id": "P53365"
+                }
+              ],
+              "value": "ARFIP2"
+            }
+          }
+        ],
+        "sequence": {
+          "value": "MTDGILGKAATMEIPIHGNGEAGQLPEDDGLEQDLQQVMVSGPNLNETSIVSGGYGGSGDGLIPTGSGRHPSHSATPAGPGDEVARGIAGEKFDIVKKWGINTYKCTKQLLSERFGRGSRTVDLELELQIELLRETKRKYESVLQLGRALTAHLYSLLQTQHALGDAFADLSQKSPELQEEFGYNAETQKLLCKNGETLLGAVNFFVSSINTLVTKTMEDTLMTVKQYEAARLEYDAYRTDLEELSLGPRDAGTRGRLESAQATFQAHRDKYEKLRGDVAIKLKFLEENKIKVMHKQLLLFHNAVSAYFAGNQKQLEQTLQQFNIKLRPPGAEKPSWLEEQ",
+          "length": 341,
+          "molWeight": 37711,
+          "crc64": "04085CA06F349160",
+          "md5": "F772E4ECEBD320DF0EBFA1180AADC870"
+        },
+        "extraAttributes": {
+          "uniParcId": "UPI00005993D0"
+        }
+      }
+    ]
+  },
+  "ARHGEF7": {
+    "human": [
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "Q14155",
+        "organism": {
+          "scientificName": "Homo sapiens",
+          "commonName": "Human",
+          "taxonId": 9606,
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Chordata",
+            "Craniata",
+            "Vertebrata",
+            "Euteleostomi",
+            "Mammalia",
+            "Eutheria",
+            "Euarchontoglires",
+            "Primates",
+            "Haplorrhini",
+            "Catarrhini",
+            "Hominidae",
+            "Homo"
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "value": "ARHGEF7"
+            }
+          }
+        ],
+        "sequence": {
+          "value": "MNSAEQTVTWLITLGVLESPKKTISDPEGFLQASLKDGVVLCRLLERLLPGTIEKVYPEPRSESECLSNIREFLRGCGASLRLELLFPPSQPPQHLVTTILLSASTFDANDLYQGQNFNKVLSSLVTLNKVTADIGLGSDSVCARPSSHRIKSFDSLGSQSLHTRTSKLFQGQYRSLDMTDNSNNQLVVRAKFNFQQTNEDELSFSKGDVIHVTRVEEGGWWEGTLNGRTGWFPSNYVREVKASEKPVSPKSGTLKSPPKGFDTTAINKSYYNVVLQNILETENEYSKELQTVLSTYLRPLQTSEKLSSANISYLMGNLEEICSFQQMLVQSLEECTKLPEAQQRVGGCFLNLMPQMKTLYLTYCANHPSAVNVLTEHSEELGEFMETKGASSPGILVLTTGLSKPFMRLDKYPTLLKELERHMEDYHTDRQDIQKSMAAFKNLSAQCQEVRKRKELELQILTEAIRNWEGDDIKTLGNVTYMSQVLIQCAGSEEKNERYLLLFPNVLLMLSASPRMSGFIYQGKLPTTGMTITKLEDSENHRNAFEISGSMIERILVSCNNQQDLQEWVEHLQKQTKVTSVGNPTIKPHSVPSHTLPSHPVTPSSKHADSKPAPLTPAYHTLPHPSHHGTPHTTINWGPLEPPKTPKPWSLSCLRPAPPLRPSAALCYKEDLSKSPKTMKKLLPKRKPERKPSDEEFASRKSTAALEEDAQILKVIEAYCTSAKTRQTLNSTWQGTDLMHNHVLADDDQPSLDSLGRRSSLSRLEPSDLSEDSDYDSIWTAHSYRMGSTSRKSCCSYISHQN",
+          "length": 803,
+          "molWeight": 90012,
+          "crc64": "613EBA839E6FDBFD",
+          "md5": "886235D719DB8633D4A8449D05A6CF9B"
+        },
+        "extraAttributes": {
+          "uniParcId": "UPI00002132CC"
+        }
+      }
+    ],
+    "mouse": [
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "Q9ES28",
+        "organism": {
+          "scientificName": "Mus musculus",
+          "commonName": "Mouse",
+          "taxonId": 10090,
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Chordata",
+            "Craniata",
+            "Vertebrata",
+            "Euteleostomi",
+            "Mammalia",
+            "Eutheria",
+            "Euarchontoglires",
+            "Glires",
+            "Rodentia",
+            "Myomorpha",
+            "Muroidea",
+            "Muridae",
+            "Murinae",
+            "Mus",
+            "Mus"
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "value": "Arhgef7"
+            }
+          }
+        ],
+        "sequence": {
+          "value": "MNSAEQTVTWLITLGVLESPKKTISDPEVFLQASLKDGVVLCRLLERLLPGTIEKVYPEPRNESECLSNIREFLRACGASLRLETFDANDLYQGQNFNKVLSSLVTLNKVTADIGLGSDSVCARPSSHRIKSFDSLGSQSSHSRTSKLLQSQYRSLDMTDNTNSQLVVRAKFNFQQTNEDELSFSKGDVIHVTRVEEGGWWEGTHNGRTGWFPSNYVREIKPSEKPVSPKSGTLKSPPKGFDTTAINKSYYNVVLQNILETEHEYSKELQSVLSTYLRPLQTSDKLSSANTSYLMGNLEEISSFQQVLVQSLEECTKSPEAQQRVGGCFLSLMPQMRTLYLAYCANHPSAVSVLTEHSEDLGEFMETKGASSPGILVLTTGLSKPFMRLDKYPTLLKELERHMEDYHPDRQDIQKSMTAFKNLSAQCQEVRKRKELELQILTEPIRSWEGDDIKTLGSVTYMSQVTIQCAGSEEKNERYLLLFPNLLLMLSASPRMSGFIYQGKLPTTGMTITKLEDSENHRNAFEISGSMIERILVSCTSQQDLHEWVEHLQKQTKVTSVSNPTIKPHSVPSHTLPSHPLTPSSKHADSKPVALTPAYHTLPHPSHHGTPHTTISWGPLEPPKTPKPWSLSCLRPAPPLRPSAALCYKEDLSKSPKTMKKLLPKRKPERKPSDEEFAVRKSTAALEEDAQILKVIEAYCTSAKTRQTLNSTWQGTDLMHNHVLADDDQSSLDSLGRRSSLSRLEPSDLSEDSEYDSIWTAHSYRMGSASRSRKESAPQVLLPEEEKIIVEETKSNGQTVIEEKSLVDTVYALKDEVQELRQDNKKMKKSLEEEQRARKDLEKLVRKVLKNMNDPAWDETNL",
+          "length": 862,
+          "molWeight": 97056,
+          "crc64": "46D61B606B8391B4",
+          "md5": "26A3A000DA3E10EFEEB56B8605791000"
+        },
+        "extraAttributes": {
+          "uniParcId": "UPI0000EF8857"
+        }
+      }
+    ],
+    "rat": [
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "O55043",
+        "organism": {
+          "scientificName": "Rattus norvegicus",
+          "commonName": "Rat",
+          "taxonId": 10116,
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Chordata",
+            "Craniata",
+            "Vertebrata",
+            "Euteleostomi",
+            "Mammalia",
+            "Eutheria",
+            "Euarchontoglires",
+            "Glires",
+            "Rodentia",
+            "Myomorpha",
+            "Muroidea",
+            "Muridae",
+            "Murinae",
+            "Rattus"
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "value": "Arhgef7"
+            }
+          }
+        ],
+        "sequence": {
+          "value": "MTDNANSQLVVRAKFNFQQTNEDELSFSKGDVIHVTRVEEGGWWEGTHNGRTGWFPSNYVREIKPSEKPVSPKSGTLKSPPKGFDTTAINKSYYNVVLQNILETEHEYSKELQSVLSTYLWPLQTSEKLSSANTSYLMGNLEEISSFQQVLVQSLEECTKSPEAQQRVGGCFLSLMPQMRTLYLAYCANHPSAVSVLTEHSEDLGEFMETKGASSPGILVLTTGLSKPFMRLDKYPTLLKELERHMEDYHPDRQDIQKSMTAFKNLSAQCQEVRKRKELELQILTEPIRSWEGDDIKTLGSVTYMSQVTIQCAGSEEKNERYLLLFPNLLLMLSASPRMSGFIYQGKLPTTGMTITKLEDSENHRNAFEISGSMIERILVSCNNQQDLHEWVEHLQRQTKVTSVSNPTIKPHSVPSHTLPSHPLTPSSKHADSKPVALTPAYHTLPHPSHHGTPHTTISWGPLEPPKTPKPWSLSCLRPAPPLRPSAALCYKEDLSRSPKTMKKLLPKRKPERKPSDEEFAVRKSTAALEEDAQILKVIEAYCTSAKTRQTLNSSSRKESAPQVLLPEEEKIIVEETKSNGQTVIEEKSLVDTVYALKDEVQELRQDNKKMKKSLEEEQRARKDLEKLVRKVLKNMNDPAWDETNL",
+          "length": 646,
+          "molWeight": 73140,
+          "crc64": "17CDE7DD96ADEA53",
+          "md5": "5A865339ABF220A7B8ADCAC552B15619"
+        },
+        "extraAttributes": {
+          "uniParcId": "UPI0000131B53"
+        }
+      }
+    ]
+  },
+  "VAV1": {
+    "human": [
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "P15498",
+        "organism": {
+          "scientificName": "Homo sapiens",
+          "commonName": "Human",
+          "taxonId": 9606,
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Chordata",
+            "Craniata",
+            "Vertebrata",
+            "Euteleostomi",
+            "Mammalia",
+            "Eutheria",
+            "Euarchontoglires",
+            "Primates",
+            "Haplorrhini",
+            "Catarrhini",
+            "Hominidae",
+            "Homo"
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "value": "VAV1"
+            }
+          }
+        ],
+        "sequence": {
+          "value": "MELWRQCTHWLIQCRVLPPSHRVTWDGAQVCELAQALRDGVLLCQLLNNLLPHAINLREVNLRPQMSQFLCLKNIRTFLSTCCEKFGLKRSELFEAFDLFDVQDFGKVIYTLSALSWTPIAQNRGIMPFPTEEESVGDEDIYSGLSDQIDDTVEEDEDLYDCVENEEAEGDEIYEDLMRSEPVSMPPKMTEYDKRCCCLREIQQTEEKYTDTLGSIQQHFLKPLQRFLKPQDIEIIFINIEDLLRVHTHFLKEMKEALGTPGAANLYQVFIKYKERFLVYGRYCSQVESASKHLDRVAAAREDVQMKLEECSQRANNGRFTLRDLLMVPMQRVLKYHLLLQELVKHTQEAMEKENLRLALDAMRDLAQCVNEVKRDNETLRQITNFQLSIENLDQSLAHYGRPKIDGELKITSVERRSKMDRYAFLLDKALLICKRRGDSYDLKDFVNLHSFQVRDDSSGDRDNKKWSHMFLLIEDQGAQGYELFFKTRELKKKWMEQFEMAISNIYPENATANGHDFQMFSFEETTSCKACQMLLRGTFYQGYRCHRCRASAHKECLGRVPPCGRHGQDFPGTMKKDKLHRRAQDKKRNELGLPKMEVFQEYYGLPPPPGAIGPFLRLNPGDIVELTKAEAEQNWWEGRNTSTNEIGWFPCNRVKPYVHGPPQDLSVHLWYAGPMERAGAESILANRSDGTFLVRQRVKDAAEFAISIKYNVEVKHIKIMTAEGLYRITEKKAFRGLTELVEFYQQNSLKDCFKSLDTTLQFPFKEPEKRTISRPAVGSTKYFGTAKARYDFCARDRSELSLKEGDIIKILNKKGQQGWWRGEIYGRVGWFPANYVEEDYSEYC",
+          "length": 845,
+          "molWeight": 98314,
+          "crc64": "AC3BC9736FD2F138",
+          "md5": "3B6F9F9024015DA2AF565D5489F71D1A"
+        },
+        "extraAttributes": {
+          "uniParcId": "UPI0000138213"
+        }
+      }
+    ],
+    "mouse": [
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "P27870",
+        "organism": {
+          "scientificName": "Mus musculus",
+          "commonName": "Mouse",
+          "taxonId": 10090,
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Chordata",
+            "Craniata",
+            "Vertebrata",
+            "Euteleostomi",
+            "Mammalia",
+            "Eutheria",
+            "Euarchontoglires",
+            "Glires",
+            "Rodentia",
+            "Myomorpha",
+            "Muroidea",
+            "Muridae",
+            "Murinae",
+            "Mus",
+            "Mus"
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "value": "Vav1"
+            }
+          }
+        ],
+        "sequence": {
+          "value": "MELWRQCTHWLIQCRVLPPSHRVTWEGAQVCELAQALRDGVLLCQLLNNLLPQAINLREVNLRPQMSQFLCLKNIRTFLSTCCEKFGLKRSELFEAFDLFDVQDFGKVIYTLSALSWTPIAQNKGIMPFPTEDSALNDEDIYSGLSDQIDDTAEEDEDLYDCVENEEAEGDEIYEDLMRLESVPTPPKMTEYDKRCCCLREIQQTEEKYTDTLGSIQQHFMKPLQRFLKPQDMETIFVNIEELFSVHTHFLKELKDALAGPGATTLYQVFIKYKERFLVYGRYCSQVESASKHLDQVATAREDVQMKLEECSQRANNGRFTLRDLLMVPMQRVLKYHLLLQELVKHTQDATEKENLRLALDAMRDLAQCVNEVKRDNETLRQITNFQLSIENLDQSLANYGRPKIDGELKITSVERRSKTDRYAFLLDKALLICKRRGDSYDLKASVNLHSFQVRDDSSGERDNKKWSHMFLLIEDQGAQGYELFFKTRELKKKWMEQFEMAISNIYPENATANGHDFQMFSFEETTSCKACQMLLRGTFYQGYRCYRCRAPAHKECLGRVPPCGRHGQDFAGTMKKDKLHRRAQDKKRNELGLPKMEVFQEYYGIPPPPGAFGPFLRLNPGDIVELTKAEAEHNWWEGRNTATNEVGWFPCNRVHPYVHGPPQDLSVHLWYAGPMERAGAEGILTNRSDGTYLVRQRVKDTAEFAISIKYNVEVKHIKIMTSEGLYRITEKKAFRGLLELVEFYQQNSLKDCFKSLDTTLQFPYKEPERRAISKPPAGSTKYFGTAKARYDFCARDRSELSLKEGDIIKILNKKGQQGWWRGEIYGRIGWFPSNYVEEDYSEYC",
+          "length": 845,
+          "molWeight": 98137,
+          "crc64": "3666DCCD1C5229DA",
+          "md5": "D24B4D340411D2BCA6FD6FF8AAB51C85"
+        },
+        "extraAttributes": {
+          "uniParcId": "UPI000002861F"
+        }
+      }
+    ],
+    "rat": [
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "P54100",
+        "organism": {
+          "scientificName": "Rattus norvegicus",
+          "commonName": "Rat",
+          "taxonId": 10116,
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Chordata",
+            "Craniata",
+            "Vertebrata",
+            "Euteleostomi",
+            "Mammalia",
+            "Eutheria",
+            "Euarchontoglires",
+            "Glires",
+            "Rodentia",
+            "Myomorpha",
+            "Muroidea",
+            "Muridae",
+            "Murinae",
+            "Rattus"
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "value": "Vav1"
+            }
+          }
+        ],
+        "sequence": {
+          "value": "MELWRQCTHWLIQCRVLPPSHRVTWEGAQVCELAQALRDGVLLCQLLNNLLPHAINLREVNLRPQMSQFLCLKNIRTFLSTCCEKFGLKRSELFEAFDLFDVQDFGKVIYTLSALSWTPIAQNKGIMPFPTEDSALGDEDIYSGLSDQIDDTAEEDEDLYDCVENEEAEGDEIYEDLMRSESVPTPPKMTEYDKRCCCLREIQQTEEKYTDTLGSIQQHFMKPLQRFLKPQDMETIFVNIEELLSVHTHFLKELKDALSGPGATMLYQVFIKYKERFLVYGRYCSQVESAIKHLDQVATAREDVQMKLEECSQRANNGRFTLRDLLMVPMQRVLKYHLLLQELVKHTQDTTEKENLRLALDAMRDLAQCVNEVKRDNETLRQITNFQLSIENLDQSLANYGRPKIDGELKITSVERRSKTDRYAFLLDKALLICKRRGDSYDLKASVNLHSFQVRDDSSGERDNKKWSHMFLLIEDQGAQGYELFFKTRELKKKWMEQFEMAISNIYPENATANGHDFQMFSFEETTSCKACQMLLRGTFYQGYRCYRCRAPAHKECLGRVPPCGRQDFSGTMKKDKLHRRAQDKKRNELGLPKMEVCQEYYGIPPPPGAFGPFLRLNPGDIVELTKAEAEHTWWEGRNTATNEVGWFPCNRVRPYVHGPPQDLSVHLWYAGPMERAGAEGILTNRSDGTYLVRQRVKDTAEFAISIKYNVEVKHIKIMTSEGLYRITEKKAFRGLPELVEFYQQNSLKDCFKSLDTTLQFPYKEPERRAINKPPVGSTKYFGTAKARYDFCARDRSELSLKEGDIIKILNKKGQQGWWRGEIYGRIGWFPSNYVEEDYSEYC",
+          "length": 843,
+          "molWeight": 97954,
+          "crc64": "C4A5CACD45FCB80E",
+          "md5": "DC0F2CA6EE77FA2CFB6CA195978E0E03"
+        },
+        "extraAttributes": {
+          "uniParcId": "UPI0000138214"
+        }
+      }
+    ],
+    "bovine": [
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "Q08DN7",
+        "organism": {
+          "scientificName": "Bos taurus",
+          "commonName": "Bovine",
+          "taxonId": 9913,
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Chordata",
+            "Craniata",
+            "Vertebrata",
+            "Euteleostomi",
+            "Mammalia",
+            "Eutheria",
+            "Laurasiatheria",
+            "Artiodactyla",
+            "Ruminantia",
+            "Pecora",
+            "Bovidae",
+            "Bovinae",
+            "Bos"
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "value": "VAV1"
+            }
+          }
+        ],
+        "sequence": {
+          "value": "MELWRQCTHWLIQCRVLPPSHRVTWDGAQVCELAQALRDGVLLCQLLNNLLPHAINLREVNLRPQMSQFLCLKNIRTFLSTCYEKFGLKRSELFEAFDLFDVQDFGKVIYTLSALSWTPIAQNKGIMPFPTEESVGDEDIYSGLSDQIDDTVEEDEDLYDCVENEEAEGDEVYEDLMRSEPVPMPPKMTEYDKRCCCLREIQQTEEKYTDTLGSIQQHFMKPLQRFLKPQDVEIIFINIEDLLRVHTHFLKEMKEALANPGASTLYQVFIKYKERFLIYGRYCSQVESASKHLDRVATAREDVQMKLEECSQRANNGRFTLRDLLMVPMQRVLKYHLLLQELVKHTQDAMEKDNLRLALDAMRDLAQCVNEVKRDNETLRQITNFQLSIENLDQSLAHYGRPKIDGELKITSVERRSKMDRYAFLLDKALLICKRRGDTYDLKDFVNLHSFQVRDDSSGERDNKKWTHMFLLIEDQGAQGYELFFKTRELKKKWMEQFEMAISNIYPENATANGHDFQMFSFEETTSCKACQMLLRGTFYQGYRCQRCRAPAHKECLGRVPPCGRHGQDYSGTMKKDKPHRRAQDKKRNELGLPKMEVCQEYYGLPPPPGAIGPFLRLNPGDIVELTKAEAEQNWWEGRNISTNEVGWFPCNRVKPYVHGPPQDLSVHLWYAGPMERAGAESILTNRSDGTFLVRQRVKDAAEFAISIKYNVEVKHIKIMTAEGLYRITEKKAFRGLTELVEFYQQNSLKDCFKSLDTTLQFPFKEPERRAINKPSAGSIKIFGTAKARYDFCARDRSELSLKEGDIVKILNKKGQQGWWRGEIYGRIGWFPSNYVEEDYSEYC",
+          "length": 844,
+          "molWeight": 98243,
+          "crc64": "0A9C26F419D23BC6",
+          "md5": "1483A62F953CB5261A6C8ED9570F66C5"
+        },
+        "extraAttributes": {
+          "uniParcId": "UPI0000E267FA"
+        }
+      }
+    ]
+  },
+  "CDC42": {
+    "human": [
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "P60953",
+        "organism": {
+          "scientificName": "Homo sapiens",
+          "commonName": "Human",
+          "taxonId": 9606,
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Chordata",
+            "Craniata",
+            "Vertebrata",
+            "Euteleostomi",
+            "Mammalia",
+            "Eutheria",
+            "Euarchontoglires",
+            "Primates",
+            "Haplorrhini",
+            "Catarrhini",
+            "Hominidae",
+            "Homo"
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "evidences": [
+                {
+                  "evidenceCode": "ECO:0000312",
+                  "source": "HGNC",
+                  "id": "HGNC:1736"
+                }
+              ],
+              "value": "CDC42"
+            }
+          }
+        ],
+        "sequence": {
+          "value": "MQTIKCVVVGDGAVGKTCLLISYTTNKFPSEYVPTVFDNYAVTVMIGGEPYTLGLFDTAGQEDYDRLRPLSYPQTDVFLVCFSVVSPSSFENVKEKWVPEITHHCPKTPFLLVGTQIDLRDDPSTIEKLAKNKQKPITPETAEKLARDLKAVKYVECSALTQKGLKNVFDEAILAALEPPEPKKSRRCVLL",
+          "length": 191,
+          "molWeight": 21259,
+          "crc64": "51A437E22A4D8FFF",
+          "md5": "D9B64B513364641990EF76B8F136CF82"
+        },
+        "extraAttributes": {
+          "uniParcId": "UPI0000000356"
+        }
+      }
+    ],
+    "mouse": [
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "P60766",
+        "organism": {
+          "scientificName": "Mus musculus",
+          "commonName": "Mouse",
+          "taxonId": 10090,
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Chordata",
+            "Craniata",
+            "Vertebrata",
+            "Euteleostomi",
+            "Mammalia",
+            "Eutheria",
+            "Euarchontoglires",
+            "Glires",
+            "Rodentia",
+            "Myomorpha",
+            "Muroidea",
+            "Muridae",
+            "Murinae",
+            "Mus",
+            "Mus"
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "evidences": [
+                {
+                  "evidenceCode": "ECO:0000312",
+                  "source": "MGI",
+                  "id": "MGI:106211"
+                }
+              ],
+              "value": "Cdc42"
+            }
+          }
+        ],
+        "sequence": {
+          "value": "MQTIKCVVVGDGAVGKTCLLISYTTNKFPSEYVPTVFDNYAVTVMIGGEPYTLGLFDTAGQEDYDRLRPLSYPQTDVFLVCFSVVSPSSFENVKEKWVPEITHHCPKTPFLLVGTQIDLRDDPSTIEKLAKNKQKPITPETAEKLARDLKAVKYVECSALTQKGLKNVFDEAILAALEPPEPKKSRRCVLL",
+          "length": 191,
+          "molWeight": 21259,
+          "crc64": "51A437E22A4D8FFF",
+          "md5": "D9B64B513364641990EF76B8F136CF82"
+        },
+        "extraAttributes": {
+          "uniParcId": "UPI0000000356"
+        }
+      }
+    ],
+    "rat": [
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "Q8CFN2",
+        "organism": {
+          "scientificName": "Rattus norvegicus",
+          "commonName": "Rat",
+          "taxonId": 10116,
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Chordata",
+            "Craniata",
+            "Vertebrata",
+            "Euteleostomi",
+            "Mammalia",
+            "Eutheria",
+            "Euarchontoglires",
+            "Glires",
+            "Rodentia",
+            "Myomorpha",
+            "Muroidea",
+            "Muridae",
+            "Murinae",
+            "Rattus"
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "evidences": [
+                {
+                  "evidenceCode": "ECO:0000312",
+                  "source": "RGD",
+                  "id": "71043"
+                }
+              ],
+              "value": "Cdc42"
+            }
+          }
+        ],
+        "sequence": {
+          "value": "MQTIKCVVVGDGAVGKTCLLISYTTNKFPSEYVPTVFDNYAVTVMIGGEPYTLGLFDTAGQEDYDRLRPLSYPQTDVFLVCFSVVSPSSFENVKEKWVPEITHHCPKTPFLLVGTQIDLRDDPSTIEKLAKNKQKPITPETAEKLARDLKAVKYVECSALTQKGLKNVFDEAILAALEPPEPKKSRRCVLL",
+          "length": 191,
+          "molWeight": 21259,
+          "crc64": "51A437E22A4D8FFF",
+          "md5": "D9B64B513364641990EF76B8F136CF82"
+        },
+        "extraAttributes": {
+          "uniParcId": "UPI0000000356"
+        }
+      }
+    ],
+    "bovine": [
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "Q2KJ93",
+        "organism": {
+          "scientificName": "Bos taurus",
+          "commonName": "Bovine",
+          "taxonId": 9913,
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Chordata",
+            "Craniata",
+            "Vertebrata",
+            "Euteleostomi",
+            "Mammalia",
+            "Eutheria",
+            "Laurasiatheria",
+            "Artiodactyla",
+            "Ruminantia",
+            "Pecora",
+            "Bovidae",
+            "Bovinae",
+            "Bos"
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "value": "CDC42"
+            }
+          }
+        ],
+        "sequence": {
+          "value": "MQTIKCVVVGDGAVGKTCLLISYTTNKFPSEYVPTVFDNYAVTVMIGGEPYTLGLFDTAGQEDYDRLRPLSYPQTDVFLVCFSVVSPSSFENVKEKWVPEITHHCPKTPFLLVGTQIDLRDDPSTIEKLAKNKQKPITPETAEKLARDLKAVKYVECSALTQKGLKNVFDEAILAALEPPEPKKSRRCVLL",
+          "length": 191,
+          "molWeight": 21259,
+          "crc64": "51A437E22A4D8FFF",
+          "md5": "D9B64B513364641990EF76B8F136CF82"
+        },
+        "extraAttributes": {
+          "uniParcId": "UPI0000000356"
+        }
+      }
+    ],
+    "chicken": [
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "Q90694",
+        "organism": {
+          "scientificName": "Gallus gallus",
+          "commonName": "Chicken",
+          "taxonId": 9031,
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Chordata",
+            "Craniata",
+            "Vertebrata",
+            "Euteleostomi",
+            "Archelosauria",
+            "Archosauria",
+            "Dinosauria",
+            "Saurischia",
+            "Theropoda",
+            "Coelurosauria",
+            "Aves",
+            "Neognathae",
+            "Galloanserae",
+            "Galliformes",
+            "Phasianidae",
+            "Phasianinae",
+            "Gallus"
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "value": "CDC42"
+            }
+          }
+        ],
+        "sequence": {
+          "value": "MQTIKCVVVGDGAVGKTCLLISYTTNKFPSEYVPTVFDNYAVTVMIGGEPYTLGLFDTAGQEDYDRLRPLSYPQTDVFLVCFSVVSPSSFENVKEKWVPEITHHCPKTPFLLVGTQIDLRDDPSTIEKLAKNKQKPITPETAEKLARDLKAVKYVECSALTQKGLKNVFDEAILAALEPPEPKKTRRCVLL",
+          "length": 191,
+          "molWeight": 21273,
+          "crc64": "51A437E22A4D8BEF",
+          "md5": "E520F4542B128398BC725255A883120B"
+        },
+        "extraAttributes": {
+          "uniParcId": "UPI000012AE2D"
+        }
+      }
+    ],
+    "fruit_fly": [
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "P40793",
+        "organism": {
+          "scientificName": "Drosophila melanogaster",
+          "commonName": "Fruit fly",
+          "taxonId": 7227,
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Ecdysozoa",
+            "Arthropoda",
+            "Altocrustacea",
+            "Allotriocarida",
+            "Hexapoda",
+            "Insecta",
+            "Pterygota",
+            "Neoptera",
+            "Eumetabola",
+            "Endopterygota",
+            "Aparaglossata",
+            "Panorpida",
+            "Diptera",
+            "Brachycera",
+            "Muscomorpha",
+            "Ephydroidea",
+            "Drosophilidae",
+            "Drosophila",
+            "Sophophora"
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "value": "Cdc42"
+            }
+          }
+        ],
+        "sequence": {
+          "value": "MQTIKCVVVGDGAVGKTCLLISYTTNKFPSEYVPTVFDNYAVTVMIGGEPYTLGLFDTAGQEDYDRLRPLSYPQTDVFLVCFSVVSPSSFENVKEKWVPEITHHCQKTPFLLVGTQIDLRDENSTLEKLAKNKQKPITMEQGEKLAKELKAVKYVECSALTQKGLKNVFDEAILAALEPPEPTKKRKCKFL",
+          "length": 191,
+          "molWeight": 21403,
+          "crc64": "0AB96574ADC8E0E3",
+          "md5": "FF4396E0F82C09808116A0DED68D658E"
+        },
+        "extraAttributes": {
+          "uniParcId": "UPI00000014B8"
+        }
+      }
+    ]
+  },
+  "NCF1": {
+    "human": [
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "P14598",
+        "organism": {
+          "scientificName": "Homo sapiens",
+          "commonName": "Human",
+          "taxonId": 9606,
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Chordata",
+            "Craniata",
+            "Vertebrata",
+            "Euteleostomi",
+            "Mammalia",
+            "Eutheria",
+            "Euarchontoglires",
+            "Primates",
+            "Haplorrhini",
+            "Catarrhini",
+            "Hominidae",
+            "Homo"
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "evidences": [
+                {
+                  "evidenceCode": "ECO:0000312",
+                  "source": "HGNC",
+                  "id": "HGNC:7660"
+                }
+              ],
+              "value": "NCF1"
+            }
+          }
+        ],
+        "sequence": {
+          "value": "MGDTFIRHIALLGFEKRFVPSQHYVYMFLVKWQDLSEKVVYRRFTEIYEFHKTLKEMFPIEAGAINPENRIIPHLPAPKWFDGQRAAENRQGTLTEYCSTLMSLPTKISRCPHLLDFFKVRPDDLKLPTDNQTKKPETYLMPKDGKSTATDITGPIILQTYRAIANYEKTSGSEMALSTGDVVEVVEKSESGWWFCQMKAKRGWIPASFLEPLDSPDETEDPEPNYAGEPYVAIKAYTAVEGDEVSLLEGEAVEVIHKLLDGWWVIRKDDVTGYFPSMYLQKSGQDVSQAQRQIKRGAPPRRSSIRNAHSIHQRSRKRLSQDAYRRNSVRFLQQRRRQARPGPQSPGSPLEEERQTQRSKPQPAVPPRPSADLILNRCSESTKRKLASAV",
+          "length": 390,
+          "molWeight": 44682,
+          "crc64": "3D91EDC99A1B6417",
+          "md5": "82F4176BC0557A07E9622D61C1900C31"
+        },
+        "extraAttributes": {
+          "uniParcId": "UPI000013E46E"
+        }
+      }
+    ],
+    "mouse": [
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "Q09014",
+        "organism": {
+          "scientificName": "Mus musculus",
+          "commonName": "Mouse",
+          "taxonId": 10090,
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Chordata",
+            "Craniata",
+            "Vertebrata",
+            "Euteleostomi",
+            "Mammalia",
+            "Eutheria",
+            "Euarchontoglires",
+            "Glires",
+            "Rodentia",
+            "Myomorpha",
+            "Muroidea",
+            "Muridae",
+            "Murinae",
+            "Mus",
+            "Mus"
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "evidences": [
+                {
+                  "evidenceCode": "ECO:0000312",
+                  "source": "MGI",
+                  "id": "MGI:97283"
+                }
+              ],
+              "value": "Ncf1"
+            }
+          }
+        ],
+        "sequence": {
+          "value": "MGDTFIRHIALLGFEKRFIPSQHYVYMFLVKWQDLSEKVVYRKFTEIYEFHKMLKEMFPIEAGEIHTENRVIPHLPAPRWFDGQRAAESRQGTLTEYFNGLMGLPVKISRCPHLLDFFKVRPDDLKLPTDSQAKKPETYLVPKDGKNNVADITGPIILQTYRAIADYEKSSGTEMTVATGDVVDVVEKSESGWWFCQMKTKRGWVPASYLEPLDSPDEAEDPDPNYAGEPYVTIKAYAAVEEDEMSLSEGEAIEVIHKLLDGWWVVRKGDITGYFPSMYLQKAGEEITQAQRQIRGRGAPPRRSTIRNAQSIHQRSRKRLSQDTYRRNSVRFLQQRRRPGRPGPLSTDGTKDNPSTPRVKPQPAVPPRPSSDLILHRCTESTKRKLTSAV",
+          "length": 390,
+          "molWeight": 44667,
+          "crc64": "C8EFAB953839CE9A",
+          "md5": "15FE231A98A739CC4D63356C593C6712"
+        },
+        "extraAttributes": {
+          "uniParcId": "UPI0000021446"
+        }
+      }
+    ],
+    "rat": [
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "F1M707",
+        "organism": {
+          "scientificName": "Rattus norvegicus",
+          "commonName": "Rat",
+          "taxonId": 10116,
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Chordata",
+            "Craniata",
+            "Vertebrata",
+            "Euteleostomi",
+            "Mammalia",
+            "Eutheria",
+            "Euarchontoglires",
+            "Glires",
+            "Rodentia",
+            "Myomorpha",
+            "Muroidea",
+            "Muridae",
+            "Murinae",
+            "Rattus"
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "evidences": [
+                {
+                  "evidenceCode": "ECO:0000312",
+                  "source": "RGD",
+                  "id": "61307"
+                }
+              ],
+              "value": "Ncf1"
+            }
+          }
+        ],
+        "sequence": {
+          "value": "MGDTFIRHIALLGFEKRFVPSQHYVYMFLVKWQDLSEKVVYRKFTEIYEFHKMLKEMFPIEAGEIHTENRVIPHLPAPRWYDGQRAAESRQGTLTEYFNSLMGLPMKISRCPHLLNFFKVRPDDLKLPNDSQVKKPETYLTAKDGKNNVADITGPIILQTYRAIADYEKGSKTEMTVATGDVVDVVEKSESGWWFCQMKTKRGWVPASYLEPLDSPDEAEDPDPNYAGEPYVTIKAYAAVEEDEVSLSEGEAIEVIHKLLDGWWVVRKGDITGYFPSMYLQKAGEEITQAQRQIRSRGAPPRRSTIRNAQSIHQRSRKRLSQDTYRRNSVRFLQQRRRPARPGPQSPDSKDNPSTPRAKPQPAVPPRPSSDLILHRCTESTKRKLTSAV",
+          "length": 389,
+          "molWeight": 44712,
+          "crc64": "BB71832F5434E80C",
+          "md5": "C97278F8B874C880CACC3453A3835979"
+        },
+        "extraAttributes": {
+          "uniParcId": "UPI000019B61D"
+        }
+      }
+    ],
+    "bovine": [
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "O77774",
+        "organism": {
+          "scientificName": "Bos taurus",
+          "commonName": "Bovine",
+          "taxonId": 9913,
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Chordata",
+            "Craniata",
+            "Vertebrata",
+            "Euteleostomi",
+            "Mammalia",
+            "Eutheria",
+            "Laurasiatheria",
+            "Artiodactyla",
+            "Ruminantia",
+            "Pecora",
+            "Bovidae",
+            "Bovinae",
+            "Bos"
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "evidences": [
+                {
+                  "evidenceCode": "ECO:0000250",
+                  "source": "UniProtKB",
+                  "id": "P14598"
+                }
+              ],
+              "value": "NCF1"
+            }
+          }
+        ],
+        "sequence": {
+          "value": "MGDHFIRHIALLGFEKRFVPSQHYVYMFLVKWQDLSEKVVYRRFTEIYEFHKILKEMFPIEAGDINPENRIIPHLPAPRWYDGQRVAESRQGTLTEYCSTLMSLPVKISRCPHLLNFFKVRPDDLKLPTDSQVKKPETYLMPKDGKNNAADITGPIILQTYRAIADYEKGSSSQMALATGDVVDVVEKNESGWWFCQMKTKRGWVPASYLEPLDSPDEAEDPEPNYAGEPYITIKAYTAVLEDEISLEEGEAIEVIHKLLDGWWVIRKEDVTGYFPSMYLQKAGQDVAQAKSQIKSRGAPPRRSSIRNAHSIHQRSRKRLSQDTYRRNSVRFMQQRRHQRPEPQRSRSALREQQQPKTERPKPQPAVPPRPSADLILHRCSESTKRKLASAV",
+          "length": 392,
+          "molWeight": 45346,
+          "crc64": "79199BD86AE80DB7",
+          "md5": "7E4622290B88517D7339117E5B21FEEC"
+        },
+        "extraAttributes": {
+          "uniParcId": "UPI000012FE38"
+        }
+      }
+    ]
+  },
+  "CYBA": {
+    "human": [
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "P13498",
+        "organism": {
+          "scientificName": "Homo sapiens",
+          "commonName": "Human",
+          "taxonId": 9606,
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Chordata",
+            "Craniata",
+            "Vertebrata",
+            "Euteleostomi",
+            "Mammalia",
+            "Eutheria",
+            "Euarchontoglires",
+            "Primates",
+            "Haplorrhini",
+            "Catarrhini",
+            "Hominidae",
+            "Homo"
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "evidences": [
+                {
+                  "evidenceCode": "ECO:0000312",
+                  "source": "HGNC",
+                  "id": "HGNC:2577"
+                }
+              ],
+              "value": "CYBA"
+            }
+          }
+        ],
+        "sequence": {
+          "value": "MGQIEWAMWANEQALASGLILITGGIVATAGRFTQWYFGAYSIVAGVFVCLLEYPRGKRKKGSTMERWGQKYMTAVVKLFGPFTRNYYVRAVLHLLLSVPAGFLLATILGTACLAIASGIYLLAAVRGEQWTPIEPKPRERPQIGGTIKQPPSNPPPRPPAEARKKPSEEEAAVAAGGPPGGPQVNPIPVTDEVV",
+          "length": 195,
+          "molWeight": 21013,
+          "crc64": "428427AD19398240",
+          "md5": "E1F69E11EA9866DDCE75A0DD8826BE1D"
+        },
+        "extraAttributes": {
+          "uniParcId": "UPI000013D1BE"
+        }
+      }
+    ],
+    "mouse": [
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "Q61462",
+        "organism": {
+          "scientificName": "Mus musculus",
+          "commonName": "Mouse",
+          "taxonId": 10090,
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Chordata",
+            "Craniata",
+            "Vertebrata",
+            "Euteleostomi",
+            "Mammalia",
+            "Eutheria",
+            "Euarchontoglires",
+            "Glires",
+            "Rodentia",
+            "Myomorpha",
+            "Muroidea",
+            "Muridae",
+            "Murinae",
+            "Mus",
+            "Mus"
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "evidences": [
+                {
+                  "evidenceCode": "ECO:0000312",
+                  "source": "MGI",
+                  "id": "MGI:1316658"
+                }
+              ],
+              "value": "Cyba"
+            }
+          }
+        ],
+        "sequence": {
+          "value": "MGQIEWAMWANEQALASGLILITGGIVATAGRFTQWYFGAYSIAAGVLICLLEYPRGKRKKGSTMERCGQKYLTSVVKLFGPLTRNYYVRAALHFLLSVPAGFLLATILGTVCLAIASVIYLLAAIRGEQWTPIEPKPKERPQVGGTIKQPPTNPPPRPPAEVRKKPSEGEEEAASAGGPQVNPMPVTDEVV",
+          "length": 192,
+          "molWeight": 20748,
+          "crc64": "10DA1F9A54F44E80",
+          "md5": "0F9D9FC827B81858967778FF3DBED8A8"
+        },
+        "extraAttributes": {
+          "uniParcId": "UPI0000001A29"
+        }
+      }
+    ],
+    "rat": [
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "Q62737",
+        "organism": {
+          "scientificName": "Rattus norvegicus",
+          "commonName": "Rat",
+          "taxonId": 10116,
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Chordata",
+            "Craniata",
+            "Vertebrata",
+            "Euteleostomi",
+            "Mammalia",
+            "Eutheria",
+            "Euarchontoglires",
+            "Glires",
+            "Rodentia",
+            "Myomorpha",
+            "Muroidea",
+            "Muridae",
+            "Murinae",
+            "Rattus"
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "evidences": [
+                {
+                  "evidenceCode": "ECO:0000312",
+                  "source": "RGD",
+                  "id": "620573"
+                }
+              ],
+              "value": "Cyba"
+            }
+          }
+        ],
+        "sequence": {
+          "value": "MGQIEWAMWANEQALASGLILITGGIVATAGRFTQWYFGAYSIVAGVLICLLEYPRGKRKKGSTMERCGQKYLTAVVKLFGPLTRNYYVRAVLHLLLSVPAGFLLATILGTVCLAIASVIYLLAAIRGEQWTPIEPKPKERPQVGGTIKQPPTNPPPRPPAEVRKKPSEAEEEAASAGGPQVNPIPVTDEVV",
+          "length": 192,
+          "molWeight": 20750,
+          "crc64": "EDFCB82C2D217AEA",
+          "md5": "D27469D665302515FF0486B1C2221B28"
+        },
+        "extraAttributes": {
+          "uniParcId": "UPI00001679DC"
+        }
+      }
+    ],
+    "bovine": [
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "O46521",
+        "organism": {
+          "scientificName": "Bos taurus",
+          "commonName": "Bovine",
+          "taxonId": 9913,
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Chordata",
+            "Craniata",
+            "Vertebrata",
+            "Euteleostomi",
+            "Mammalia",
+            "Eutheria",
+            "Laurasiatheria",
+            "Artiodactyla",
+            "Ruminantia",
+            "Pecora",
+            "Bovidae",
+            "Bovinae",
+            "Bos"
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "evidences": [
+                {
+                  "evidenceCode": "ECO:0000250",
+                  "source": "UniProtKB",
+                  "id": "P13498"
+                }
+              ],
+              "value": "CYBA"
+            }
+          }
+        ],
+        "sequence": {
+          "value": "MGQIEWAMWANEQALASGLILITGGIVATAGQFTQWYLGAYSIAAGVLVCLLEYPRGKRSKGSTMERCGQKYLTRVVKLFGPLTRNYYIRAFLHLGLAVPAGFLLATILGTACLAIASGIYLLAAIRGEQWSPIEPKPKERPQIGGTIKQPPSNPPPRPPAEARKKPSEEAAGVPTGGPQENPMPVNDEVV",
+          "length": 191,
+          "molWeight": 20496,
+          "crc64": "CE1614D50C1FBAC5",
+          "md5": "C7236BBDABEFD2E68062FFB38B383075"
+        },
+        "extraAttributes": {
+          "uniParcId": "UPI0000167C11"
+        }
+      }
+    ]
+  },
+  "CYBB": {
+    "human": [
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "P04839",
+        "organism": {
+          "scientificName": "Homo sapiens",
+          "commonName": "Human",
+          "taxonId": 9606,
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Chordata",
+            "Craniata",
+            "Vertebrata",
+            "Euteleostomi",
+            "Mammalia",
+            "Eutheria",
+            "Euarchontoglires",
+            "Primates",
+            "Haplorrhini",
+            "Catarrhini",
+            "Hominidae",
+            "Homo"
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "evidences": [
+                {
+                  "evidenceCode": "ECO:0000312",
+                  "source": "HGNC",
+                  "id": "HGNC:2578"
+                }
+              ],
+              "value": "CYBB"
+            }
+          }
+        ],
+        "sequence": {
+          "value": "MGNWAVNEGLSIFVILVWLGLNVFLFVWYYRVYDIPPKFFYTRKLLGSALALARAPAACLNFNCMLILLPVCRNLLSFLRGSSACCSTRVRRQLDRNLTFHKMVAWMIALHSAIHTIAHLFNVEWCVNARVNNSDPYSVALSELGDRQNESYLNFARKRIKNPEGGLYLAVTLLAGITGVVITLCLILIITSSTKTIRRSYFEVFWYTHHLFVIFFIGLAIHGAERIVRGQTAESLAVHNITVCEQKISEWGKIKECPIPQFAGNPPMTWKWIVGPMFLYLCERLVRFWRSQQKVVITKVVTHPFKTIELQMKKKGFKMEVGQYIFVKCPKVSKLEWHPFTLTSAPEEDFFSIHIRIVGDWTEGLFNACGCDKQEFQDAWKLPKIAVDGPFGTASEDVFSYEVVMLVGAGIGVTPFASILKSVWYKYCNNATNLKLKKIYFYWLCRDTHAFEWFADLLQLLESQMQERNNAGFLSYNIYLTGWDESQANHFAVHHDEEKDVITGLKQKTLYGRPNWDNEFKTIASQHPNTRIGVFLCGPEALAETLSKQSISNSESGPRGVHFIFNKENF",
+          "length": 570,
+          "molWeight": 65336,
+          "crc64": "7E84051BD4000CE3",
+          "md5": "D036CB5F9E69AAE333FDA62CE035A092"
+        },
+        "extraAttributes": {
+          "uniParcId": "UPI0000001628"
+        }
+      }
+    ],
+    "mouse": [
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "Q61093",
+        "organism": {
+          "scientificName": "Mus musculus",
+          "commonName": "Mouse",
+          "taxonId": 10090,
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Chordata",
+            "Craniata",
+            "Vertebrata",
+            "Euteleostomi",
+            "Mammalia",
+            "Eutheria",
+            "Euarchontoglires",
+            "Glires",
+            "Rodentia",
+            "Myomorpha",
+            "Muroidea",
+            "Muridae",
+            "Murinae",
+            "Mus",
+            "Mus"
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "evidences": [
+                {
+                  "evidenceCode": "ECO:0000312",
+                  "source": "MGI",
+                  "id": "MGI:88574"
+                }
+              ],
+              "value": "Cybb"
+            }
+          }
+        ],
+        "sequence": {
+          "value": "MGNWAVNEGLSIFVILVWLGLNVFLFINYYKVYDDGPKYNYTRKLLGSALALARAPAACLNFNCMLILLPVCRNLLSFLRGSSACCSTRIRRQLDRNLTFHKMVAWMIALHTAIHTIAHLFNVEWCVNARVGISDRYSIALSDIGDNENEEYLNFAREKIKNPEGGLYVAVTRLAGITGIVITLCLILIITSSTKTIRRSYFEVFWYTHHLFVIFFIGLAIHGAERIVRGQTAESLEEHNLDICADKIEEWGKIKECPVPKFAGNPPMTWKWIVGPMFLYLCERLVRFWRSQQKVVITKVVTHPFKTIELQMKKKGFKMEVGQYIFVKCPKVSKLEWHPFTLTSAPEEDFFSIHIRIVGDWTEGLFNACGCDKQEFQDAWKLPKIAVDGPFGTASEDVFSYEVVMLVGAGIGVTPFASILKSVWYKYCDNATSLKLKKIYFYWLCRDTHAFEWFADLLQLLETQMQERNNANFLSYNIYLTGWDESQANHFAVHHDEEKDVITGLKQKTLYGRPNWDNEFKTIASEHPNTTIGVFLCGPEALAETLSKQSISNSESGPRGVHFIFNKENF",
+          "length": 570,
+          "molWeight": 65305,
+          "crc64": "8816274E3D253DFA",
+          "md5": "E2CD6C8609B7E4AC113778C012EA81AF"
+        },
+        "extraAttributes": {
+          "uniParcId": "UPI00000213BC"
+        }
+      }
+    ],
+    "bovine": [
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "O46522",
+        "organism": {
+          "scientificName": "Bos taurus",
+          "commonName": "Bovine",
+          "taxonId": 9913,
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Chordata",
+            "Craniata",
+            "Vertebrata",
+            "Euteleostomi",
+            "Mammalia",
+            "Eutheria",
+            "Laurasiatheria",
+            "Artiodactyla",
+            "Ruminantia",
+            "Pecora",
+            "Bovidae",
+            "Bovinae",
+            "Bos"
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "evidences": [
+                {
+                  "evidenceCode": "ECO:0000250",
+                  "source": "UniProtKB",
+                  "id": "P04839"
+                }
+              ],
+              "value": "CYBB"
+            }
+          }
+        ],
+        "sequence": {
+          "value": "MGNWVVNEGISIFVILVWLGMNVFLFVWYYRVYDIPDKFFYTRKLLGSALALARAPAACLNFNCMLILLPVCRNLLSFLRGSSACCSTRIRRQLDRNLTFHKMVAWMIALHTAIHTIAHLFNVEWCVNARVNNSDPYSIALSDIGDKPNETYLNFVRQRIKNPEGGLYVAVTRLAGITGVVITLCLILIITSSTKTIRRSYFEVFWYTHHLFVIFFIGLAIHGAQRIVRGQTAESLLKHQPRNCYQNISQWGKIENCPIPEFSGNPPMTWKWIVGPMFLYLCERLVRFWRSQQKVVITKVVTHPFKTIELQMKKKGFKMEVGQYIFVKCPVVSKLEWHPFTLTSAPEEDFFSIHIRIVGDWTEGLFKACGCDKQEFQDAWKLPKIAVDGPFGTASEDVFSYEVVMLVGAGIGVTPFASILKSVWYKYCNKAPNLRLKKIYFYWLCRDTHAFEWFADLLQLLETQMQEKNNTDFLSYNICLTGWDESQASHFAMHHDEEKDVITGLKQKTLYGRPNWDNEFKTIGSQHPNTRIGVFLCGPEALADTLNKQCISNSDSGPRGVHFIFNKENF",
+          "length": 570,
+          "molWeight": 65643,
+          "crc64": "959236166089BCCC",
+          "md5": "124C0A00588B696FA867225E473B7DA4"
+        },
+        "extraAttributes": {
+          "uniParcId": "UPI0000126C00"
+        }
+      }
+    ]
+  },
+  "PAK3": {
+    "human": [
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "O75914",
+        "organism": {
+          "scientificName": "Homo sapiens",
+          "commonName": "Human",
+          "taxonId": 9606,
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Chordata",
+            "Craniata",
+            "Vertebrata",
+            "Euteleostomi",
+            "Mammalia",
+            "Eutheria",
+            "Euarchontoglires",
+            "Primates",
+            "Haplorrhini",
+            "Catarrhini",
+            "Hominidae",
+            "Homo"
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "value": "PAK3"
+            }
+          }
+        ],
+        "sequence": {
+          "value": "MSDGLDNEEKPPAPPLRMNSNNRDSSALNHSSKPLPMAPEEKNKKARLRSIFPGGGDKTNKKKEKERPEISLPSDFEHTIHVGFDAVTGEFTPDLYGSQMCPGKLPEGIPEQWARLLQTSNITKLEQKKNPQAVLDVLKFYDSKETVNNQKYMSFTSGDKSAHGYIAAHPSSTKTASEPPLAPPVSEEEDEEEEEEEDENEPPPVIAPRPEHTKSIYTRSVVESIASPAVPNKEVTPPSAENANSSTLYRNTDRQRKKSKMTDEEILEKLRSIVSVGDPKKKYTRFEKIGQGASGTVYTALDIATGQEVAIKQMNLQQQPKKELIINEILVMRENKNPNIVNYLDSYLVGDELWVVMEYLAGGSLTDVVTETCMDEGQIAAVCRECLQALDFLHSNQVIHRDIKSDNILLGMDGSVKLTDFGFCAQITPEQSKRSTMVGTPYWMAPEVVTRKAYGPKVDIWSLGIMAIEMVEGEPPYLNENPLRALYLIATNGTPELQNPERLSAVFRDFLNRCLEMDVDRRGSAKELLQHPFLKLAKPLSSLTPLIIAAKEAIKNSSR",
+          "length": 559,
+          "molWeight": 62310,
+          "crc64": "BC39AEC6F0A5478B",
+          "md5": "3773B36EB9E8DF4E378B85B2B7EA48BB"
+        },
+        "extraAttributes": {
+          "uniParcId": "UPI00001B60C1"
+        }
+      }
+    ],
+    "mouse": [
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "Q61036",
+        "organism": {
+          "scientificName": "Mus musculus",
+          "commonName": "Mouse",
+          "taxonId": 10090,
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Chordata",
+            "Craniata",
+            "Vertebrata",
+            "Euteleostomi",
+            "Mammalia",
+            "Eutheria",
+            "Euarchontoglires",
+            "Glires",
+            "Rodentia",
+            "Myomorpha",
+            "Muroidea",
+            "Muridae",
+            "Murinae",
+            "Mus",
+            "Mus"
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "value": "Pak3"
+            }
+          }
+        ],
+        "sequence": {
+          "value": "MSDSLDNEEKPPAPPLRMNSNNRDSSALNHSSKPLPMAPEEKNKKARLRSIFPGGGDKTNKKKEKERPEISLPSDFEHTIHVGFDAVTGEFTPDLYGSQMCPGKLPEGIPEQWARLLQTSNITKLEQKKNPQAVLDVLKFYDSKETVNNQKYMSFTSGDKSAHGYIAAHQSNTKTASEPPLAPPVSEEEDEEEEEEEDDNEPPPVIAPRPEHTKSIYTRSVVESIASPAAPNKEDIPPSAENANSTTLYRNTDRQRKKSKMTDEEILEKLRSIVSVGDPKKKYTRFEKIGQGASGTVYTALDIATGQEVAIKQMNLQQQPKKELIINEILVMRENKNPNIVNYLDSYLVGDELWVVMEYLAGGSLTDVVTETCMDEGQIAAVCRECLQALDFLHSNQVIHRDIKSDNILLGMDGSVKLTDFGFCAQITPEQSKRSTMVGTPYWMAPEVVTRKAYGPKVDIWSLGIMAIEMVEGEPPYLNENPLRALYLIATNGTPELQNPERLSAVFRDFLNRCLEMDVDRRGSAKELLQHPFLKLAKPLSSLTPLIIAAKEAIKNSSR",
+          "length": 559,
+          "molWeight": 62398,
+          "crc64": "9AD07B0328F0B08C",
+          "md5": "30136198D110886038C27996B0CE7E1A"
+        },
+        "extraAttributes": {
+          "uniParcId": "UPI00000E88A7"
+        }
+      }
+    ],
+    "rat": [
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "Q62829",
+        "organism": {
+          "scientificName": "Rattus norvegicus",
+          "commonName": "Rat",
+          "taxonId": 10116,
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Chordata",
+            "Craniata",
+            "Vertebrata",
+            "Euteleostomi",
+            "Mammalia",
+            "Eutheria",
+            "Euarchontoglires",
+            "Glires",
+            "Rodentia",
+            "Myomorpha",
+            "Muroidea",
+            "Muridae",
+            "Murinae",
+            "Rattus"
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "value": "Pak3"
+            }
+          }
+        ],
+        "sequence": {
+          "value": "MSDSLDNEEKPPAPPLRMNSNNRDSSALNHSSKPLPMAPEEKNKKARLRSIFPGGGDKTNKKKEKERPEISLPSDFEHTIHVGFDAVTGEFTGIPEQWARLLQTSNITKLEQKKNPQAVLDVLKFYDSKETVNNQKYMSFTSGDKSAHGYIAAHQSNTKTASEPPLAPPVSEEEDEEEEEEEDDNEPPPVIAPRPEHTKSIYTRSVVESIASPAAPNKEATPPSAENANSSTLYRNTDRQRKKSKMTDEEILEKLRSIVSVGDPKKKYTRFEKIGQGASGTVYTALDIATGQEVAIKQMNLQQQPKKELIINEILVMRENKNPNIVNYLDSYLVGDELWVVMEYLAGGSLTDVVTETCMDEGQIAAVCRECLQALDFLHSNQVIHRDIKSDNILLGMDGSVKLTDFGFCAQITPEQSKRSTMVGTPYWMAPEVVTRKAYGPKVDIWSLGIMAIEMVEGEPPYLNENPLRALYLIATNGTPELQNPERLSAVFRDFLNRCLEMDVDRRGSAKELLQHPFLKLAKPLSSLTPLILAAKEAIKNSSR",
+          "length": 544,
+          "molWeight": 60711,
+          "crc64": "7B940FC204A2B48B",
+          "md5": "A782514009ABE1CD350ECB3791411683"
+        },
+        "extraAttributes": {
+          "uniParcId": "UPI0000131225"
+        }
+      }
+    ],
+    "african_clawed_frog": [
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "Q8AXB4",
+        "organism": {
+          "scientificName": "Xenopus laevis",
+          "commonName": "African clawed frog",
+          "taxonId": 8355,
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Chordata",
+            "Craniata",
+            "Vertebrata",
+            "Euteleostomi",
+            "Amphibia",
+            "Batrachia",
+            "Anura",
+            "Pipoidea",
+            "Pipidae",
+            "Xenopodinae",
+            "Xenopus",
+            "Xenopus"
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "value": "pak3"
+            }
+          }
+        ],
+        "sequence": {
+          "value": "MSDSVDIEEKPPAPPLRMNSNNRDSSALNHCSKPLPMAPEEKNKKARLRSIFPGGGDKTNKKKEKERPEISLPSDFEHTIHVGFDAVTGEFTPDLCGSQMGTGKLPEGIPEQWARLLQTSNITKLEQKKNPQAVLDVLKFYDSKETVNNQKYMSFTSGDKSAHGYIAAHSLNAKTASEPPLAPPVSEEEDEEEEEEEDDNEPPPVIAPRPEHTKSIYTRSVIEPVALTAPAKEASTSPVTPQPENSNSSTSTLYRNTDRQRKKSKMTDEEILEKLRSIVSVGDPKKKYTRFEKIGQGASGTVYTAIDIATGQEVAIKQMNLQQQPKKELIINEILVMRENKNPNIVNYLDSYLVGDELWVVMEYLAGGSLTDVVTETCMDEGQIAAVCRECLQALDFLHSNQVIHRDIKSDNILLGMDGSVKLTDFGFCAQITPEQSKRSTMVGTPYWMAPEVVTRKAYGPKVDIWSLGIMAIEMVEGEPPYLNENPLRALYLIATNGTPELQNPERLSAIFRDFLNRCLEMDVDRRGSAKELLQHPFLKIAKPLSSLTPLIIAAKEAIKNSSR",
+          "length": 564,
+          "molWeight": 62767,
+          "crc64": "2756B9DB4AB4A0D8",
+          "md5": "6DD7E6CC7A9A9B1444030D69C2B68C01"
+        },
+        "extraAttributes": {
+          "uniParcId": "UPI00000FE2DB"
+        }
+      }
+    ]
+  },
+  "CAV1": {
+    "human": [
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "Q03135",
+        "organism": {
+          "scientificName": "Homo sapiens",
+          "commonName": "Human",
+          "taxonId": 9606,
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Chordata",
+            "Craniata",
+            "Vertebrata",
+            "Euteleostomi",
+            "Mammalia",
+            "Eutheria",
+            "Euarchontoglires",
+            "Primates",
+            "Haplorrhini",
+            "Catarrhini",
+            "Hominidae",
+            "Homo"
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "value": "CAV1"
+            }
+          }
+        ],
+        "sequence": {
+          "value": "MSGGKYVDSEGHLYTVPIREQGNIYKPNNKAMADELSEKQVYDAHTKEIDLVNRDPKHLNDDVVKIDFEDVIAEPEGTHSFDGIWKASFTTFTVTKYWFYRLLSALFGIPMALIWGIYFAILSFLHIWAVVPCIKSFLIEIQCISRVYSIYVHTVCDPLFEAVGKIFSNVRINLQKEI",
+          "length": 178,
+          "molWeight": 20472,
+          "crc64": "2424DE9B5E6521D5",
+          "md5": "12CC0D2172E0DB0DE020B4E269826307"
+        },
+        "extraAttributes": {
+          "uniParcId": "UPI00001270ED"
+        }
+      }
+    ],
+    "mouse": [
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "P49817",
+        "organism": {
+          "scientificName": "Mus musculus",
+          "commonName": "Mouse",
+          "taxonId": 10090,
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Chordata",
+            "Craniata",
+            "Vertebrata",
+            "Euteleostomi",
+            "Mammalia",
+            "Eutheria",
+            "Euarchontoglires",
+            "Glires",
+            "Rodentia",
+            "Myomorpha",
+            "Muroidea",
+            "Muridae",
+            "Murinae",
+            "Mus",
+            "Mus"
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "value": "Cav1"
+            }
+          }
+        ],
+        "sequence": {
+          "value": "MSGGKYVDSEGHLYTVPIREQGNIYKPNNKAMADEVTEKQVYDAHTKEIDLVNRDPKHLNDDVVKIDFEDVIAEPEGTHSFDGIWKASFTTFTVTKYWFYRLLSTIFGIPMALIWGIYFAILSFLHIWAVVPCIKSFLIEIQCISRVYSIYVHTFCDPLFEAIGKIFSNIRISTQKEI",
+          "length": 178,
+          "molWeight": 20539,
+          "crc64": "CF88FE9B1D3D67AE",
+          "md5": "D5F8871EEF73DB9F04D8F96AA6394DF9"
+        },
+        "extraAttributes": {
+          "uniParcId": "UPI0000003F7E"
+        }
+      }
+    ],
+    "rat": [
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "P41350",
+        "organism": {
+          "scientificName": "Rattus norvegicus",
+          "commonName": "Rat",
+          "taxonId": 10116,
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Chordata",
+            "Craniata",
+            "Vertebrata",
+            "Euteleostomi",
+            "Mammalia",
+            "Eutheria",
+            "Euarchontoglires",
+            "Glires",
+            "Rodentia",
+            "Myomorpha",
+            "Muroidea",
+            "Muridae",
+            "Murinae",
+            "Rattus"
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "value": "Cav1"
+            }
+          }
+        ],
+        "sequence": {
+          "value": "MSGGKYVDSEGHLYTVPIREQGNIYKPNNKAMADEVNEKQVYDAHTKEIDLVNRDPKHLNDDVVKIDFEDVIAEPEGTHSFDGIWKASFTTFTVTKYWFYRLLSTIFGIPMALIWGIYFAILSFLHIWAVVPCIKSFLIEIQCISRVYSIYVHTFCDPLFEAIGKIFSNIRISTQEEI",
+          "length": 178,
+          "molWeight": 20553,
+          "crc64": "55E8F6ABC7514FD2",
+          "md5": "7707C249CB53F619E289213C68368354"
+        },
+        "extraAttributes": {
+          "uniParcId": "UPI00000E785C"
+        }
+      }
+    ],
+    "bovine": [
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "P79132",
+        "organism": {
+          "scientificName": "Bos taurus",
+          "commonName": "Bovine",
+          "taxonId": 9913,
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Chordata",
+            "Craniata",
+            "Vertebrata",
+            "Euteleostomi",
+            "Mammalia",
+            "Eutheria",
+            "Laurasiatheria",
+            "Artiodactyla",
+            "Ruminantia",
+            "Pecora",
+            "Bovidae",
+            "Bovinae",
+            "Bos"
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "value": "CAV1"
+            }
+          }
+        ],
+        "sequence": {
+          "value": "MSGGKYVDSEGHLYTVPIREQGNIYKPNNKAMAEEMNEKQVYDAHTKEIDLVNRDPKHLNDDVVKIDFEDVIAEPEGTHSFDGIWKASFTTFTVTKYWFYRLLSALFGIPMALIWGIYFAILSFLHIWAVVPCIKSFLIEIQCISRVYSIYVHTFCDPLFEAIGKIFSNIRINTQKEI",
+          "length": 178,
+          "molWeight": 20595,
+          "crc64": "1A67CE55E301A3BF",
+          "md5": "3BFCF0E17B11059651AF9E87DAF4E244"
+        },
+        "extraAttributes": {
+          "uniParcId": "UPI00001270E8"
+        }
+      }
+    ],
+    "chicken": [
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "P35431",
+        "organism": {
+          "scientificName": "Gallus gallus",
+          "commonName": "Chicken",
+          "taxonId": 9031,
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Chordata",
+            "Craniata",
+            "Vertebrata",
+            "Euteleostomi",
+            "Archelosauria",
+            "Archosauria",
+            "Dinosauria",
+            "Saurischia",
+            "Theropoda",
+            "Coelurosauria",
+            "Aves",
+            "Neognathae",
+            "Galloanserae",
+            "Galliformes",
+            "Phasianidae",
+            "Phasianinae",
+            "Gallus"
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "value": "CAV1"
+            }
+          }
+        ],
+        "sequence": {
+          "value": "MSGTKYVDSEGFLYAAPVREQGNIYKPNNKMMADELSEKAVHDVDTKEIDLVNRDPKHLNDDVVKIDFEDVIAEPEGTHSFDGIWKASFTTFTVTKYWFYRLLSAIFGIPMALIWGIYFAILSFLHIWAVVPCIRSYLIEIQCISRVYSICIHTFCDPLFEAMGKVFSSIRATVRKEI",
+          "length": 178,
+          "molWeight": 20447,
+          "crc64": "B5DF7F94ED68B948",
+          "md5": "17A3CA7B67A637A0993474489342A3AB"
+        },
+        "extraAttributes": {
+          "uniParcId": "UPI00001270EB"
+        }
+      }
+    ]
+  },
+  "WASF1": {
+    "human": [
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "Q92558",
+        "organism": {
+          "scientificName": "Homo sapiens",
+          "commonName": "Human",
+          "taxonId": 9606,
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Chordata",
+            "Craniata",
+            "Vertebrata",
+            "Euteleostomi",
+            "Mammalia",
+            "Eutheria",
+            "Euarchontoglires",
+            "Primates",
+            "Haplorrhini",
+            "Catarrhini",
+            "Hominidae",
+            "Homo"
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "evidences": [
+                {
+                  "evidenceCode": "ECO:0000312",
+                  "source": "HGNC",
+                  "id": "HGNC:12732"
+                }
+              ],
+              "value": "WASF1"
+            }
+          }
+        ],
+        "sequence": {
+          "value": "MPLVKRNIDPRHLCHTALPRGIKNELECVTNISLANIIRQLSSLSKYAEDIFGELFNEAHSFSFRVNSLQERVDRLSVSVTQLDPKEEELSLQDITMRKAFRSSTIQDQQLFDRKTLPIPLQETYDVCEQPPPLNILTPYRDDGKEGLKFYTNPSYFFDLWKEKMLQDTEDKRKEKRKQKQKNLDRPHEPEKVPRAPHDRRREWQKLAQGPELAEDDANLLHKHIEVANGPASHFETRPQTYVDHMDGSYSLSALPFSQMSELLTRAEERVLVRPHEPPPPPPMHGAGDAKPIPTCISSATGLIENRPQSPATGRTPVFVSPTPPPPPPPLPSALSTSSLRASMTSTPPPPVPPPPPPPATALQAPAVPPPPAPLQIAPGVLHPAPPPIAPPLVQPSPPVARAAPVCETVPVHPLPQGEVQGLPPPPPPPPLPPPGIRPSSPVTVTALAHPPSGLHPTPSTAPGPHVPLMPPSPPSQVIPASEPKRHPSTLPVISDARSVLLEAIRKGIQLRKVEEQREQEAKHERIENDVATILSRRIAVEYSDSEDDSEFDEVDWLE",
+          "length": 559,
+          "molWeight": 61652,
+          "crc64": "44B4527BDB77BC6E",
+          "md5": "92C41EF11E8750603A43E367E009D3D9"
+        },
+        "extraAttributes": {
+          "uniParcId": "UPI000003AC31"
+        }
+      }
+    ],
+    "mouse": [
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "Q8R5H6",
+        "organism": {
+          "scientificName": "Mus musculus",
+          "commonName": "Mouse",
+          "taxonId": 10090,
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Chordata",
+            "Craniata",
+            "Vertebrata",
+            "Euteleostomi",
+            "Mammalia",
+            "Eutheria",
+            "Euarchontoglires",
+            "Glires",
+            "Rodentia",
+            "Myomorpha",
+            "Muroidea",
+            "Muridae",
+            "Murinae",
+            "Mus",
+            "Mus"
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "value": "Wasf1"
+            }
+          }
+        ],
+        "sequence": {
+          "value": "MPLVKRNIDPRHLCHTALPRGIKNELECVTNISLANIIRQLSSLSKYAEDIFGELFNEAHSFSFRVNSLQERVDRLSVSVTQLDPKEEELSLQDITMRKAFRSSTIQDQQLFDRKTLPIPLQETYDVCEQPPPLNILTPYRDDGKEGLKFYTNPSYFFDLWKEKMLQDTEDKRKEKRKQKQKNLDRPHEPEKVPRAPHDRRREWQKLAQGPELAEDDADLLHKHIEVANGPASHYETRPQTYVDHMDGSYSLSALPFSQMSELLTRAEERVLVRPHEPPPPPPMHGAGDAKPTPTCISSATGLIENRPQSPAAGRTPVFVSPTPPPPPPPLPSALSTSSLRASMTSTPPPPVPPPPPPPATALQAPAVPPPPAPLQIAPGVLHPAPPPIAPPLVQPSPPVARAAPVCETVPVHPLPQGEVQGLPPPPPPPPLPPPGIRPSSPVAVAALAHPPSGLHPAPSTAPGPHAPLMPPSPPSQVLPASEPKRHPSTLPVISDARSVLLEAIRKGIQLRKVEEQREQEAKHERIENDVATILSRRIAVEYSDSEDDSEFDEVDWLE",
+          "length": 559,
+          "molWeight": 61509,
+          "crc64": "8746910987D80D16",
+          "md5": "07EC9CB7D132D1FDD10316141B354370"
+        },
+        "extraAttributes": {
+          "uniParcId": "UPI00000276DD"
+        }
+      }
+    ],
+    "rat": [
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "Q5BJU7",
+        "organism": {
+          "scientificName": "Rattus norvegicus",
+          "commonName": "Rat",
+          "taxonId": 10116,
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Chordata",
+            "Craniata",
+            "Vertebrata",
+            "Euteleostomi",
+            "Mammalia",
+            "Eutheria",
+            "Euarchontoglires",
+            "Glires",
+            "Rodentia",
+            "Myomorpha",
+            "Muroidea",
+            "Muridae",
+            "Murinae",
+            "Rattus"
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "value": "Wasf1"
+            }
+          }
+        ],
+        "sequence": {
+          "value": "MPLVKRNIDPRHLCHTALPRGIKNELECVTNISLANIIRQLSSLSKYAEDIFGELFNEAHSFSFRVNSLQERVDRLSVSVTQLDPKEEELSLQDITMRKAFRSSTIQDQQLFDRKTLPIPLQETYDVCEQPPPLNVLTPYRDDGKEGLKFYTNPSYFFDLWKEKMLQDTEDKRKEKRKQKQKNLDRPHEPEKVPRAPHDRRREWQKLAQGPELAEDDADLLHKHIEVANGPASHFETRPQTYVDHMDGSYSLSALPFSQMSELLSRAEERVLVRPHEPPPPPPMHAAGDARPTPTCVSSAAGLIENRPQSPAAGRTPVFVSPTPPPPPPPLPSALSTSSLRASMTSTPPPPVPPPPPPPAPALQAPAVPPPPAPLQIAPGVLHPAPPPIAPPLVQPSPPVARAAPVCETVPVHPLPQGEVQGLPPPPPPPPLPPPGIRPSSPVTVAALAHPPSGLHPTPSPAPGPHAPLMPPSPPSQVLPASEPKRHPSTLPVISDARSVLLEAIRKGIQLRKVEEQREQEAKHERIENDVATILSRRIAVEYSDSEDDSEFDEVDWLE",
+          "length": 559,
+          "molWeight": 61515,
+          "crc64": "5682117C6281D401",
+          "md5": "8E5210650D569072763A178C028DE74D"
+        },
+        "extraAttributes": {
+          "uniParcId": "UPI0000182D3B"
+        }
+      }
+    ],
+    "bovine": [
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "Q0IIJ3",
+        "organism": {
+          "scientificName": "Bos taurus",
+          "commonName": "Bovine",
+          "taxonId": 9913,
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Chordata",
+            "Craniata",
+            "Vertebrata",
+            "Euteleostomi",
+            "Mammalia",
+            "Eutheria",
+            "Laurasiatheria",
+            "Artiodactyla",
+            "Ruminantia",
+            "Pecora",
+            "Bovidae",
+            "Bovinae",
+            "Bos"
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "evidences": [
+                {
+                  "evidenceCode": "ECO:0000312",
+                  "source": "EMBL",
+                  "id": "AAI22613.1"
+                }
+              ],
+              "value": "WASF1"
+            }
+          }
+        ],
+        "sequence": {
+          "value": "MPLVKRNIDPRHLCHTALPRGIKNELECVTNISLANIIRQLSSLSKYAEDIFGELFNEAHSFSFRVNSLQERVDRLSVSVTQLDPKEEELSLQDITMRKAFRSSTIQDQQLFDRKTLPIPLQETYDVCEQPPPLNILTPYRDDGKEGLKFYTNPSYFFDLWKEKMLQDTEDKRKEKRKQKQKNLDRPHEPEKVPRAPHDRRREWQKLAQGPELAEDDANLLHKHIEVANGPASHFETRPQTYVDHMDGSYSLSALPFSQMSELLTRAEERVLVRPHEPPPPPPMHGAGDAKPIPTCISSATGLIENRPQSPATGRTPVFVSPTPPPPPPPLPSALSTSSLRASMTSTPPPPVPPPPPPPTTALQAPAVPPPPAPLQIAPGVLHPAPPPIAPPLVQPSPPVARAAPVCETVPVHPLPQGEVQGLPPPPPPPPLPPPGIRPSSPVTVAALAHPPSGLHPTPSTAPGPHVPLMPPSPPSQVTPASEPKRHPSTLPVISDARSVLLEAIRKGIQLRKVEEQREQEAKHERIENDVATILSRRIAVEYSDSEDDSEFDEVDWLE",
+          "length": 559,
+          "molWeight": 61640,
+          "crc64": "E1CE0954B42C9C79",
+          "md5": "0A45F22F8DC0B2213CFE0010A642DBF5"
+        },
+        "extraAttributes": {
+          "uniParcId": "UPI0000DDA8A2"
+        }
+      }
+    ]
+  },
+  "PIK3R1": {
+    "human": [
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "P27986",
+        "organism": {
+          "scientificName": "Homo sapiens",
+          "commonName": "Human",
+          "taxonId": 9606,
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Chordata",
+            "Craniata",
+            "Vertebrata",
+            "Euteleostomi",
+            "Mammalia",
+            "Eutheria",
+            "Euarchontoglires",
+            "Primates",
+            "Haplorrhini",
+            "Catarrhini",
+            "Hominidae",
+            "Homo"
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "value": "PIK3R1"
+            }
+          }
+        ],
+        "sequence": {
+          "value": "MSAEGYQYRALYDYKKEREEDIDLHLGDILTVNKGSLVALGFSDGQEARPEEIGWLNGYNETTGERGDFPGTYVEYIGRKKISPPTPKPRPPRPLPVAPGSSKTEADVEQQALTLPDLAEQFAPPDIAPPLLIKLVEAIEKKGLECSTLYRTQSSSNLAELRQLLDCDTPSVDLEMIDVHVLADAFKRYLLDLPNPVIPAAVYSEMISLAPEVQSSEEYIQLLKKLIRSPSIPHQYWLTLQYLLKHFFKLSQTSSKNLLNARVLSEIFSPMLFRFSAASSDNTENLIKVIEILISTEWNERQPAPALPPKPPKPTTVANNGMNNNMSLQDAEWYWGDISREEVNEKLRDTADGTFLVRDASTKMHGDYTLTLRKGGNNKLIKIFHRDGKYGFSDPLTFSSVVELINHYRNESLAQYNPKLDVKLLYPVSKYQQDQVVKEDNIEAVGKKLHEYNTQFQEKSREYDRLYEEYTRTSQEIQMKRTAIEAFNETIKIFEEQCQTQERYSKEYIEKFKREGNEKEIQRIMHNYDKLKSRISEIIDSRRRLEEDLKKQAAEYREIDKRMNSIKPDLIQLRKTRDQYLMWLTQKGVRQKKLNEWLGNENTEDQYSLVEDDEDLPHHDEKTWNVGSSNRNKAENLLRGKRDGTFLVRESSKQGCYACSVVVDGEVKHCVINKTATGYGFAEPYNLYSSLKELVLHYQHTSLVQHNDSLNVTLAYPVYAQQRR",
+          "length": 724,
+          "molWeight": 83598,
+          "crc64": "B9DAD8416C33140F",
+          "md5": "5FCAFD869A5A794742E5D699000E29F8"
+        },
+        "extraAttributes": {
+          "uniParcId": "UPI000013D9FF"
+        }
+      }
+    ],
+    "mouse": [
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "P26450",
+        "organism": {
+          "scientificName": "Mus musculus",
+          "commonName": "Mouse",
+          "taxonId": 10090,
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Chordata",
+            "Craniata",
+            "Vertebrata",
+            "Euteleostomi",
+            "Mammalia",
+            "Eutheria",
+            "Euarchontoglires",
+            "Glires",
+            "Rodentia",
+            "Myomorpha",
+            "Muroidea",
+            "Muridae",
+            "Murinae",
+            "Mus",
+            "Mus"
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "value": "Pik3r1"
+            }
+          }
+        ],
+        "sequence": {
+          "value": "MSAEGYQYRALYDYKKEREEDIDLHLGDILTVNKGSLVALGFSDGQEARPEDIGWLNGYNETTGERGDFPGTYVEYIGRKRISPPTPKPRPPRPLPVAPGSSKTEADTEQQALPLPDLAEQFAPPDVAPPLLIKLLEAIEKKGLECSTLYRTQSSSNPAELRQLLDCDAASVDLEMIDVHVLADAFKRYLADLPNPVIPVAVYNEMMSLAQELQSPEDCIQLLKKLIRLPNIPHQCWLTLQYLLKHFFKLSQASSKNLLNARVLSEIFSPVLFRFPAASSDNTEHLIKAIEILISTEWNERQPAPALPPKPPKPTTVANNSMNNNMSLQDAEWYWGDISREEVNEKLRDTADGTFLVRDASTKMHGDYTLTLRKGGNNKLIKIFHRDGKYGFSDPLTFNSVVELINHYRNESLAQYNPKLDVKLLYPVSKYQQDQVVKEDNIEAVGKKLHEYNTQFQEKSREYDRLYEEYTRTSQEIQMKRTAIEAFNETIKIFEEQCQTQERYSKEYIEKFKREGNEKEIQRIMHNHDKLKSRISEIIDSRRRLEEDLKKQAAEYREIDKRMNSIKPDLIQLRKTRDQYLMWLTQKGVRQKKLNEWLGNENTEDQYSLVEDDEDLPHHDEKTWNVGSSNRNKAENLLRGKRDGTFLVRESSKQGCYACSVVVDGEVKHCVINKTATGYGFAEPYNLYSSLKELVLHYQHTSLVQHNDSLNVTLAYPVYAQQRR",
+          "length": 724,
+          "molWeight": 83517,
+          "crc64": "9975D7AD8BABBA9C",
+          "md5": "166E5376A1C60B05724AD5C8946C1315"
+        },
+        "extraAttributes": {
+          "uniParcId": "UPI0000023C51"
+        }
+      }
+    ],
+    "rat": [
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "Q63787",
+        "organism": {
+          "scientificName": "Rattus norvegicus",
+          "commonName": "Rat",
+          "taxonId": 10116,
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Chordata",
+            "Craniata",
+            "Vertebrata",
+            "Euteleostomi",
+            "Mammalia",
+            "Eutheria",
+            "Euarchontoglires",
+            "Glires",
+            "Rodentia",
+            "Myomorpha",
+            "Muroidea",
+            "Muridae",
+            "Murinae",
+            "Rattus"
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "value": "Pik3r1"
+            }
+          }
+        ],
+        "sequence": {
+          "value": "MSAEGYQYRALYDYKKEREEDIDLHLGDILTVNKGSLVALGFSDGQEARPEDIGWLNGYNETTGERGDFPGTYVEYIGRKRISPPTPKPRPPRPLPVAPGSSKTEADTEQPVLTLPDLAEQFAPPDVAPPLLIKLLEAIEKKGLECSTLYRTQSSSNPAELRQLLDCDPPSVDLDVFDEHVLADAFKRYLADLPNPVIPVAVYNEMMSLAQEVPSSEDYIQLLKKLIRSPNIPHQYWLTLQYLLKHFFKLSQASSKNLLNARALSEIFSHVLFRFPAASSDNTEHLIKAVELLISAEWSERQPAPALPPKPPKPTSIANNSMNNNMSLQDAEWYWGDISREEVNEKLRDTADGTFLVRDASTKMHGDYTLTLRKGGNNKLIKIFHRDGKYGFSDPLTFNSVVELINHYRNESLAQYNPKLDVKLLYPVSKYQQDQVVKEDNIEAVGKKLHEYNTQFQEKSREYDRLYEEYTRTSQEIQMKRTAIEAFNDTIKIFEEQCHPQERYSKDYIEKFKREGNEKEIQRIMHNHDKLKSRISEIIDSRRRLEEDLKKQAAEYREIDKRMNSIKPDLIQLRKTRDQYLMWLTQKGVRQKKLNEWLGNENTEDQYSLVDDDEDLPHHDEKTWNVGSSNRNKAENLLRGKRDGTFLVRESSKQGCYACSVVVDGEVKHCVINKTATGYGFAEPYNLYSSLKELVLHYQHTSLVQHNDSLNVTLAYPVYAQQRR",
+          "length": 724,
+          "molWeight": 83531,
+          "crc64": "95C65CF612873B84",
+          "md5": "D5AB2A83F8CB850116CDA95CFF24C749"
+        },
+        "extraAttributes": {
+          "uniParcId": "UPI000013106A"
+        }
+      }
+    ],
+    "bovine": [
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "P23727",
+        "organism": {
+          "scientificName": "Bos taurus",
+          "commonName": "Bovine",
+          "taxonId": 9913,
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Chordata",
+            "Craniata",
+            "Vertebrata",
+            "Euteleostomi",
+            "Mammalia",
+            "Eutheria",
+            "Laurasiatheria",
+            "Artiodactyla",
+            "Ruminantia",
+            "Pecora",
+            "Bovidae",
+            "Bovinae",
+            "Bos"
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "value": "PIK3R1"
+            }
+          }
+        ],
+        "sequence": {
+          "value": "MSAEGYQYRALYDYKKEREEDIDLHLGDILTVNKGSLVALGFSDGQEAKPEEIGWLNGYNETTGERGDFPGTYVEYIGRKKISPPTPKPRPPRPLPVAPGPSKTEADSEQQASTLPDLAEQFAPPDVAPPLLIKLVEAIEKKGLECSTLYRTQSSSNPAELRQLLDCDTASLDLEMFDVHVLADAFKRYLLDLPNPVIPVAVSSELISLAPEVQSSEEYIQLLKKLIRSPSIPHQYWLTLQYLLKHFFKLSQTSSKNLLNARVLSELFSPLLFRFPAASSENTEHLIKIIEILISTEWNERQPAPALPPKPPKPTTVANNGMNNNMSLQDAEWYWGDISREEVNEKLRDTADGTFLVRDASTKMHGDYTLTLRKGGNNKLIKIFHRDGKYGFSDPLTFNSVVELINHYRNESLAQYNPKLDVKLLYPVSKYQQDQVVKEDNIEAVGKKLHEYNTQFQEKSREYDRLYEDYTRTSQEIQMKRTAIEAFNETIKIFEEQCQTQERYSKEYIEKFKREGNETEIQRIMHNYEKLKSRISEIVDSRRRLEEDLKKQAAEYREIDKRMNSIKPDLIQLRKTRDQYLMWLTQKGVRQKKLNEWLGNENTEDQYSLVEDDEDLPHHDEKTWNVGSSNRNKAENLLRGKRDGTFLVRESSKQGCYACSVVVDGEVKHCVINKTATGYGFAEPYNLYSSLKELVLHYQHTSLVQHNDSLNVTLAYPVYAQQRR",
+          "length": 724,
+          "molWeight": 83497,
+          "crc64": "EBDF6E754BBF7321",
+          "md5": "D83F488E58CF6D1E8A0065451B2543FD"
+        },
+        "extraAttributes": {
+          "uniParcId": "UPI0000131069"
+        }
+      }
+    ]
+  },
+  "WASF2": {
+    "human": [
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "Q9Y6W5",
+        "organism": {
+          "scientificName": "Homo sapiens",
+          "commonName": "Human",
+          "taxonId": 9606,
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Chordata",
+            "Craniata",
+            "Vertebrata",
+            "Euteleostomi",
+            "Mammalia",
+            "Eutheria",
+            "Euarchontoglires",
+            "Primates",
+            "Haplorrhini",
+            "Catarrhini",
+            "Hominidae",
+            "Homo"
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "evidences": [
+                {
+                  "evidenceCode": "ECO:0000312",
+                  "source": "HGNC",
+                  "id": "HGNC:12733"
+                }
+              ],
+              "value": "WASF2"
+            }
+          }
+        ],
+        "sequence": {
+          "value": "MPLVTRNIEPRHLCRQTLPSVRSELECVTNITLANVIRQLGSLSKYAEDIFGELFTQANTFASRVSSLAERVDRLQVKVTQLDPKEEEVSLQGINTRKAFRSSTIQDQKLFDRNSLPVPVLETYNTCDTPPPLNNLTPYRDDGKEALKFYTDPSYFFDLWKEKMLQDTKDIMKEKRKHRKEKKDNPNRGNVNPRKIKTRKEEWEKMKMGQEFVESKEKLGTSGYPPTLVYQNGSIGCVENVDASSYPPPPQSDSASSPSPSFSEDNLPPPPAEFSYPVDNQRGSGLAGPKRSSVVSPSHPPPAPPLGSPPGPKPGFAPPPAPPPPPPPMIGIPPPPPPVGFGSPGTPPPPSPPSFPPHPDFAAPPPPPPPPAADYPTLPPPPLSQPTGGAPPPPPPPPPPGPPPPPFTGADGQPAIPPPLSDTTKPKSSLPAVSDARSDLLSAIRQGFQLRRVEEQREQEKRDVVGNDVATILSRRIAVEYSDSEDDSSEFDEDDWSD",
+          "length": 498,
+          "molWeight": 54284,
+          "crc64": "C737CE963016DE94",
+          "md5": "76629D3D36D8F401F7031FEE7859636E"
+        },
+        "extraAttributes": {
+          "uniParcId": "UPI0000000D74"
+        }
+      }
+    ],
+    "mouse": [
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "Q8BH43",
+        "organism": {
+          "scientificName": "Mus musculus",
+          "commonName": "Mouse",
+          "taxonId": 10090,
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Chordata",
+            "Craniata",
+            "Vertebrata",
+            "Euteleostomi",
+            "Mammalia",
+            "Eutheria",
+            "Euarchontoglires",
+            "Glires",
+            "Rodentia",
+            "Myomorpha",
+            "Muroidea",
+            "Muridae",
+            "Murinae",
+            "Mus",
+            "Mus"
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "evidences": [
+                {
+                  "evidenceCode": "ECO:0000312",
+                  "source": "MGI",
+                  "id": "MGI:1098641"
+                }
+              ],
+              "value": "Wasf2"
+            }
+          }
+        ],
+        "sequence": {
+          "value": "MPLVTRNIEPRHLCRQTLPSDTSELECRTNITLANVIRQLGSLSKYAEDIFGEICTQASAFASRVNSLAERVDRVQVKVTQLDPKEEEVSLQGINTRKAFRSSTTQDQKLFDRNSLPVPVLETYNSCDAPPPLNNLSPYRDDGKEALKFYTNPSYFFDLWKEKMLQDTKDIMKEKRKHRKEKKDNPNRGNVNPRKIKTRKEEWEKMKMGQEFVESKERLGPSGYSSTLVYQNGSIGSVENVDAASYPPPPQSDSASSPSPSFSEDNLPPPPAEFSYPADNQRGSVLAGPKRTSMVSPSHPPPAPPLSSPPGPKPGFAPPPAPPPPPPMSVPPPLPSMGFGSPGTPPPPSPPSFPPHPDFAAPPPPPPPPAADYPMPPPPLSQPSGGAPPPPPPPPPPGPPPLPFSGADGQPAAPPPPPPSEATKPKSSLPAVSDARSDLLSAIRQGFQLRRVEEQREQEKRDVVGNDVATILSRRIAVEYSDSEDDSSEFDEDDWSD",
+          "length": 497,
+          "molWeight": 54074,
+          "crc64": "4F970D0577792503",
+          "md5": "233A20BFDB981646170CB4120C4B304B"
+        },
+        "extraAttributes": {
+          "uniParcId": "UPI0000027E7C"
+        }
+      }
+    ],
+    "bovine": [
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "A2VDK6",
+        "organism": {
+          "scientificName": "Bos taurus",
+          "commonName": "Bovine",
+          "taxonId": 9913,
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Chordata",
+            "Craniata",
+            "Vertebrata",
+            "Euteleostomi",
+            "Mammalia",
+            "Eutheria",
+            "Laurasiatheria",
+            "Artiodactyla",
+            "Ruminantia",
+            "Pecora",
+            "Bovidae",
+            "Bovinae",
+            "Bos"
+          ]
+        },
+        "genes": [
+          {
+            "geneName": {
+              "value": "WASF2"
+            }
+          }
+        ],
+        "sequence": {
+          "value": "MPLVTRNIEPRHLCRQTLPSVRSELECMTNITLANVIRQLGSLSKYAEDIFGELFTQANTFASRVSSLAERVDRLQVKVTQLDPKEEEVSLQGINTRKAFRSSTVQDQKLFDRNSLPIPVLETYNTCDTPPPLNNLTPYRDDGKEALKFYTDPSYFFDLWKEKMLQDTKDIMKEKRKHRKEKKDNPNRGNVNPRKIKTRKEEWEKMKMGQEFVESKEKPSRYPPTLVYQNGSIGSVENVDAGNYPPPPQSDSISPPSPSFSEDNLPPPPAEFSYPADNNQRAGLKRSSVVSPSHPPPAPPLGSAPGPKPGFAPPPAPPPPPPMINTPPPPPPGGFGSPATPPPPSPPSFPPHPDFAAPPPPPPPPAVDYSTLPPPPLSQSAGGAPPPPPPPPPPGPPPPPFSGADGQLAAPPPPLSDTTKPKSSLPPVSDARSDLLSAIRQGFQLRRVEEQREQEKRDVVGNDVATILSRRIAVEYSDSEDDSSEFDEDEWSD",
+          "length": 493,
+          "molWeight": 54031,
+          "crc64": "67DFD8519C2788FE",
+          "md5": "6B2352669200D1A7295FA17C7F4EE00E"
+        },
+        "extraAttributes": {
+          "uniParcId": "UPI00005BBE03"
+        }
+      }
+    ]
+  }
+}

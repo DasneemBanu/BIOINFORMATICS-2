@@ -1,0 +1,29 @@
+{
+  "seed_protein": "RAC1",
+  "retrieval_date": "2026-12-10",
+  "min_score": 0.7,
+  "selected_21_proteins": [
+    "RAC1",
+    "RAC2",
+    "HACE1",
+    "PAK1",
+    "PAK2",
+    "BAIAP2",
+    "RAP1GDS1",
+    "NCF2",
+    "ARHGDIA",
+    "ARFIP2",
+    "ARHGEF7",
+    "VAV1",
+    "CDC42",
+    "NCF1",
+    "CYBA",
+    "CYBB",
+    "PAK3",
+    "CAV1",
+    "WASF1",
+    "PIK3R1",
+    "WASF2"
+  ],
+  "partner_count": 20
+}

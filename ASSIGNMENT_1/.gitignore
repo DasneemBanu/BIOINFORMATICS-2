@@ -1,0 +1,14 @@
+
+# Python virtual environment
+.venv/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Streamlit cache
+.streamlit/secrets.toml
+
+# Temporary files
+*.tmp
+.DS_Store
