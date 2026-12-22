@@ -41,6 +41,7 @@ An assignment involving the analysis of the RAC1 gene/protein using bioinformati
 5. Open the local URL displayed in the terminal.
 
 ## Author
+DASNEEM BANU BINTI HAJA (A24CS0066)
 
 Bioinformatics II Student  
 SECB3103-01
