@@ -217,369 +217,255 @@ def display_alignment_result(result, seq1, seq2):
         st.write(traceback_path)
 
 
-# MAIN APPLICATION
-st.title("🧬 Bioinformatics Laboratory Application")
+
+# --------------------------------------------------
+# LAB 2 - PAIRWISE SEQUENCE ALIGNMENT
+# --------------------------------------------------
+
+# Shared session state with Lab 1
+if "protein_record" not in st.session_state:
+    st.session_state.protein_record = None
+
+
+st.title("🧬 Lab 2 - Pairwise Sequence Alignment")
 
 st.write(
-    "This application combines Lab 1 Protein Analysis "
-    "and Lab 2 Pairwise Sequence Alignment."
+    "Compare two biological sequences using "
+    "Global Alignment or Local Alignment."
 )
 
 st.divider()
 
 
-# Store retrieved protein in session state
-if "protein_record" not in st.session_state:
+# --------------------------------------------------
+# SEQUENCE 1 INPUT
+# --------------------------------------------------
 
-    st.session_state.protein_record = None
+st.subheader("Sequence 1")
 
+source1 = st.selectbox(
+    "Choose Sequence 1 source",
+    [
+        "Enter sequence manually",
+        "Use retrieved Lab 1 protein"
+    ],
+    key="source1"
+)
 
+if source1 == "Enter sequence manually":
 
-# APPLICATION TABS
-tab1, tab2 = st.tabs([
-    "Lab 1 - Protein Analysis",
-    "Lab 2 - Pairwise Alignment"
-])
-
-
-
-# TAB 1 - LAB 1 PROTEIN ANALYSIS
-with tab1:
-
-    st.header("Lab 1 - Protein Analysis")
-
-    st.write(
-        "Retrieve a protein sequence using its protein ID "
-        "and perform basic protein analysis."
+    input_seq1 = st.text_area(
+        "Enter Sequence 1",
+        placeholder="Example: ATCG",
+        key="input_seq1"
     )
 
-    protein_id = st.text_input(
-        "Enter Protein ID",
-        placeholder="Example: P04637"
-    )
+else:
 
-    retrieve = st.button(
-        "Retrieve Protein",
-        key="retrieve_protein"
-    )
-
-    if retrieve:
-
-        if protein_id.strip() != "":
-
-            try:
-
-                with st.spinner("Retrieving protein data..."):
-
-                    record = retrieve_data(protein_id.strip())
-
-                    st.session_state.protein_record = record
-
-                st.success("Protein retrieved successfully!")
-
-            except Exception as e:
-
-                st.error(
-                    f"Unable to retrieve protein data: {e}"
-                )
-
-        else:
-
-            st.warning("Please enter a Protein ID.")
-
-    # Display retrieved protein information
     if st.session_state.protein_record is not None:
 
-        record = st.session_state.protein_record
+        input_seq1 = str(
+            st.session_state.protein_record.seq
+        )
 
-        st.divider()
+        st.success(
+            "Using the retrieved Lab 1 protein sequence."
+        )
 
-        st.subheader("Protein Basic Information")
+        st.text_area(
+            "Sequence 1",
+            value=input_seq1,
+            disabled=True,
+            key="retrieved_seq1"
+        )
 
-        st.write(f"**Protein ID:** {record.id}")
+    else:
 
-        st.write(f"**Name:** {record.name}")
+        input_seq1 = ""
 
-        st.write(f"**Description:** {record.description}")
+        st.warning(
+            "Please retrieve a protein in Lab 1 first."
+        )
 
-        st.write("**Sequence:**")
 
-        st.code(str(record.seq), language=None)
+st.divider()
 
-        # Perform protein analysis
+
+# --------------------------------------------------
+# SEQUENCE 2 INPUT
+# --------------------------------------------------
+
+st.subheader("Sequence 2")
+
+source2 = st.selectbox(
+    "Choose Sequence 2 source",
+    [
+        "Enter sequence manually",
+        "Use retrieved Lab 1 protein"
+    ],
+    key="source2"
+)
+
+if source2 == "Enter sequence manually":
+
+    input_seq2 = st.text_area(
+        "Enter Sequence 2",
+        placeholder="Example: ATGG",
+        key="input_seq2"
+    )
+
+else:
+
+    if st.session_state.protein_record is not None:
+
+        input_seq2 = str(
+            st.session_state.protein_record.seq
+        )
+
+        st.success(
+            "Using the retrieved Lab 1 protein sequence."
+        )
+
+        st.text_area(
+            "Sequence 2",
+            value=input_seq2,
+            disabled=True,
+            key="retrieved_seq2"
+        )
+
+    else:
+
+        input_seq2 = ""
+
+        st.warning(
+            "Please retrieve a protein in Lab 1 first."
+        )
+
+
+st.divider()
+
+
+# --------------------------------------------------
+# ALIGNMENT METHOD
+# --------------------------------------------------
+
+st.subheader("Alignment Method")
+
+alignment_method = st.radio(
+    "Choose alignment method",
+    [
+        "Global Alignment (Needleman-Wunsch)",
+        "Local Alignment (Smith-Waterman)"
+    ]
+)
+
+st.divider()
+
+
+# --------------------------------------------------
+# SCORING PARAMETERS
+# --------------------------------------------------
+
+st.subheader("Scoring Parameters")
+
+col1, col2, col3 = st.columns(3)
+
+with col1:
+
+    match_score = st.number_input(
+        "Match Score",
+        value=2,
+        step=1
+    )
+
+with col2:
+
+    mismatch_score = st.number_input(
+        "Mismatch Score",
+        value=-1,
+        step=1
+    )
+
+with col3:
+
+    gap_penalty = st.number_input(
+        "Gap Penalty",
+        value=-2,
+        step=1
+    )
+
+
+st.divider()
+
+
+# --------------------------------------------------
+# PERFORM ALIGNMENT
+# --------------------------------------------------
+
+perform_alignment = st.button(
+    "Perform Alignment",
+    type="primary",
+    use_container_width=True
+)
+
+if perform_alignment:
+
+    # Clean sequences
+    seq1 = clean_sequence(input_seq1)
+    seq2 = clean_sequence(input_seq2)
+
+    # Validate sequences
+    valid1, message1 = validate_sequence(seq1)
+    valid2, message2 = validate_sequence(seq2)
+
+    if not valid1:
+
+        st.error(f"Sequence 1: {message1}")
+
+    elif not valid2:
+
+        st.error(f"Sequence 2: {message2}")
+
+    else:
+
         try:
 
-            (
-                seq_length,
-                aa_composition,
-                molecular_weight,
-                isoelectric_point
-            ) = get_basic_analysis(record.seq)
+            with st.spinner(
+                "Performing sequence alignment..."
+            ):
 
-            st.divider()
+                if alignment_method.startswith("Global"):
 
-            st.subheader("Protein Basic Analysis")
+                    result = global_alignment(
+                        seq1,
+                        seq2,
+                        match_score,
+                        mismatch_score,
+                        gap_penalty
+                    )
 
-            col1, col2 = st.columns(2)
+                else:
 
-            col1.metric(
-                "Sequence Length",
-                seq_length
+                    result = local_alignment(
+                        seq1,
+                        seq2,
+                        match_score,
+                        mismatch_score,
+                        gap_penalty
+                    )
+
+            st.success(
+                "Alignment completed successfully!"
             )
 
-            col2.metric(
-                "Molecular Weight",
-                f"{molecular_weight:.2f} Da"
-            )
-
-            st.metric(
-                "Isoelectric Point",
-                f"{isoelectric_point:.2f}"
-            )
-
-            st.subheader("Amino Acid Composition")
-
-            aa_df = pd.DataFrame(
-                list(aa_composition.items()),
-                columns=["Amino Acid", "Count"]
-            )
-
-            st.dataframe(
-                aa_df,
-                use_container_width=True
+            display_alignment_result(
+                result,
+                seq1,
+                seq2
             )
 
         except Exception as e:
 
             st.error(
-                f"Unable to analyse this protein sequence: {e}"
+                f"An error occurred during alignment: {e}"
             )
-
-
-# TAB 2 - LAB 2 PAIRWISE SEQUENCE ALIGNMENT
-with tab2:
-
-    st.header("Lab 2 - Pairwise Sequence Alignment")
-
-    st.write(
-        "Compare two biological sequences using "
-        "Global Alignment or Local Alignment."
-    )
-
-    st.divider()
-
-    # Sequence 1 input
-    st.subheader("Sequence 1")
-
-    source1 = st.selectbox(
-        "Choose Sequence 1 source",
-        [
-            "Enter sequence manually",
-            "Use retrieved Lab 1 protein"
-        ],
-        key="source1"
-    )
-
-    if source1 == "Enter sequence manually":
-
-        input_seq1 = st.text_area(
-            "Enter Sequence 1",
-            placeholder="Example: ATCG",
-            key="input_seq1"
-        )
-
-    else:
-
-        if st.session_state.protein_record is not None:
-
-            input_seq1 = str(
-                st.session_state.protein_record.seq
-            )
-
-            st.success(
-                "Using the retrieved Lab 1 protein sequence."
-            )
-
-            st.text_area(
-                "Sequence 1",
-                value=input_seq1,
-                disabled=True,
-                key="retrieved_seq1"
-            )
-
-        else:
-
-            input_seq1 = ""
-
-            st.warning(
-                "Please retrieve a protein in Lab 1 first."
-            )
-
-    st.divider()
-
-
-    # Sequence 2 input
-    st.subheader("Sequence 2")
-
-    source2 = st.selectbox(
-        "Choose Sequence 2 source",
-        [
-            "Enter sequence manually",
-            "Use retrieved Lab 1 protein"
-        ],
-        key="source2"
-    )
-
-    if source2 == "Enter sequence manually":
-
-        input_seq2 = st.text_area(
-            "Enter Sequence 2",
-            placeholder="Example: ATGG",
-            key="input_seq2"
-        )
-
-    else:
-
-        if st.session_state.protein_record is not None:
-
-            input_seq2 = str(
-                st.session_state.protein_record.seq
-            )
-
-            st.success(
-                "Using the retrieved Lab 1 protein sequence."
-            )
-
-            st.text_area(
-                "Sequence 2",
-                value=input_seq2,
-                disabled=True,
-                key="retrieved_seq2"
-            )
-
-        else:
-
-            input_seq2 = ""
-
-            st.warning(
-                "Please retrieve a protein in Lab 1 first."
-            )
-
-    st.divider()
-
-
-    # Alignment method
-    st.subheader("Alignment Method")
-
-    alignment_method = st.radio(
-        "Choose alignment method",
-        [
-            "Global Alignment (Needleman-Wunsch)",
-            "Local Alignment (Smith-Waterman)"
-        ]
-    )
-
-    st.divider()
-
-    # Scoring parameters
-    st.subheader("Scoring Parameters")
-
-    col1, col2, col3 = st.columns(3)
-
-    with col1:
-
-        match_score = st.number_input(
-            "Match Score",
-            value=2,
-            step=1
-        )
-
-    with col2:
-
-        mismatch_score = st.number_input(
-            "Mismatch Score",
-            value=-1,
-            step=1
-        )
-
-    with col3:
-
-        gap_penalty = st.number_input(
-            "Gap Penalty",
-            value=-2,
-            step=1
-        )
-
-    st.divider()
-
-    # Perform alignment
-    perform_alignment = st.button(
-        "Perform Alignment",
-        type="primary",
-        use_container_width=True
-    )
-
-    if perform_alignment:
-
-        # Clean sequences
-        seq1 = clean_sequence(input_seq1)
-
-        seq2 = clean_sequence(input_seq2)
-
-        # Validate both sequences
-        valid1, message1 = validate_sequence(seq1)
-
-        valid2, message2 = validate_sequence(seq2)
-
-        if not valid1:
-
-            st.error(f"Sequence 1: {message1}")
-
-        elif not valid2:
-
-            st.error(f"Sequence 2: {message2}")
-
-        else:
-
-            try:
-
-                with st.spinner("Performing sequence alignment..."):
-
-                    # Global Alignment
-                    if alignment_method.startswith("Global"):
-
-                        result = global_alignment(
-                            seq1,
-                            seq2,
-                            match_score,
-                            mismatch_score,
-                            gap_penalty
-                        )
-
-                    # Local Alignment
-                    else:
-
-                        result = local_alignment(
-                            seq1,
-                            seq2,
-                            match_score,
-                            mismatch_score,
-                            gap_penalty
-                        )
-
-                st.success(
-                    "Alignment completed successfully!"
-                )
-
-                # Display results
-                display_alignment_result(
-                    result,
-                    seq1,
-                    seq2
-                )
-
-            except Exception as e:
-
-                st.error(
-                    f"An error occurred during alignment: {e}"
-                )

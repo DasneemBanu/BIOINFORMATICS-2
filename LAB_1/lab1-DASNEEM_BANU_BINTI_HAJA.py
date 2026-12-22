@@ -33,9 +33,11 @@ protein_id = st.text_input('Enter Uniprot ID')
 retrieve = st.button('Retrieve')
 
 if retrieve:
-    if protein_id!="":
-    	# your function calls and execution of processes at HERE
+    if protein_id != "":
         record = retrieve_data(protein_id)
+
+        # Save retrieved protein for Lab 2
+        st.session_state.protein_record = record
 
         #display basic info
         st.subheader("Protein Basic Information")
